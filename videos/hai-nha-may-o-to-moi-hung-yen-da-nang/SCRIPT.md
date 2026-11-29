@@ -1,0 +1,7 @@
+Chỉ trong ba ngày, Việt Nam có thêm hai dự án nhà máy ô tô mới ở Hưng Yên và Đà Nẵng, tổng công suất hai trăm bảy mươi nghìn xe mỗi năm.
+Sáng hai mươi chín tháng mười một, nhà máy ô tô của liên doanh Ô-mô-đa và Gia-cu Việt Nam, giữa Tập đoàn Giê-lê-xim-cô và hãng Che-ri của Trung Quốc, đã khánh thành tại Khu công nghiệp Hưng Phú, tỉnh Hưng Yên.
+Giai đoạn một và hai, nhà máy có vốn đầu tư ba trăm mười chín triệu đô la Mỹ, công suất một trăm hai mươi nghìn xe mỗi năm. Hai mẫu xe đầu tiên dùng động cơ điện, kết hợp động cơ đốt trong để phát điện.
+Theo số liệu nêu tại lễ khánh thành, mười tháng đầu năm nay, sản lượng ô tô sản xuất, lắp ráp trong nước đạt khoảng bốn trăm sáu mươi tám nghìn xe, tăng hai mươi lăm phẩy một phần trăm. Cả năm hai nghìn không trăm hai mươi lăm, toàn thị trường khoảng sáu trăm linh bốn nghìn xe.
+Trước đó, ngày hai mươi bảy tháng mười một, tập đoàn Tân Thành Đô khởi công khu liên hợp ô tô bốn trăm triệu đô la Mỹ tại Đà Nẵng, công suất một trăm năm mươi nghìn xe mỗi năm.
+Tuy vậy, sản lượng lắp ráp tăng nhanh trong khi mức phụ thuộc linh kiện nhập khẩu vẫn cao. Quyết định chín trăm hai mươi chín của Thủ tướng đặt mục tiêu tỷ lệ nội địa hóa của ngành đạt hai mươi hai đến ba mươi phần trăm vào năm hai nghìn không trăm ba mươi.
+Theo bạn, làn sóng nhà máy ô tô mới sẽ giúp Việt Nam làm chủ công nghệ, hay vẫn chủ yếu là lắp ráp linh kiện nhập khẩu? Hãy để lại bình luận quan điểm của bạn.
