@@ -1,0 +1,73 @@
+<template>
+  <style>
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+
+#root { position:absolute; inset:0; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#fff; background:transparent; font-variant-numeric:tabular-nums; }
+#content { position:absolute; inset:0; transform-origin:50% 45%; }
+.kick { position:absolute; left:64px; top:300px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.credit { position:absolute; right:14px; bottom:12px; padding:5px 10px; border-radius:6px; background:rgba(11,14,20,0.78); font-weight:500; font-size:18px; color:rgba(255,255,255,0.9); }
+.cutflash { position:absolute; inset:0; z-index:6; pointer-events:none; opacity:0; background:linear-gradient(180deg, rgba(255,90,31,0.4), rgba(255,68,56,0.18)); }
+.vdiv { position:absolute; width:4px; border-radius:2px; background:linear-gradient(180deg, rgba(255,90,31,0), #FF5A1F 18%, #FF5A1F 82%, rgba(255,90,31,0)); transform-origin:50% 50%; transform:scaleY(0); box-shadow:0 0 18px rgba(255,90,31,0.45); }
+.hdiv { position:absolute; height:4px; border-radius:2px; background:linear-gradient(90deg, rgba(255,90,31,0), #FF5A1F 15%, #FF5A1F 85%, rgba(255,90,31,0)); transform-origin:50% 50%; transform:scaleX(0); box-shadow:0 0 18px rgba(255,90,31,0.45); }
+
+
+.d-head { position:absolute; left:64px; right:64px; top:370px; font-weight:800; font-size:50px; line-height:1.18; color:#fff; opacity:0; }
+.d-head b { color:#FF5A1F; }
+.d-blk { position:absolute; left:64px; right:64px; text-align:center; }
+.d-blk.a { top:540px; } .d-blk.b { top:1100px; }
+.d-lab { font-weight:700; font-size:34px; color:rgba(255,255,255,0.85); opacity:0; }
+.d-num { font-weight:900; line-height:1; letter-spacing:-0.04em; opacity:0; }
+.d-blk.a .d-num { font-size:250px; line-height:1.15; color:#FF5A1F; text-shadow:0 0 60px rgba(255,90,31,0.35); margin-top:24px; }
+.d-blk.b .d-num { font-size:150px; line-height:1.15; color:rgba(255,255,255,0.55); margin-top:16px; }
+.d-mid { position:absolute; left:0; right:0; top:1000px; height:60px; }
+.d-mid .hdiv { left:120px; right:120px; top:28px; }
+.d-vs { position:absolute; left:50%; top:0; width:120px; height:60px; margin-left:-60px; border-radius:30px; background:#0B0E14; border:2px solid #FF5A1F; display:flex; align-items:center; justify-content:center; font-weight:900; font-size:28px; color:#FF5A1F; opacity:0; }
+.d-note { position:absolute; left:64px; right:64px; top:1420px; text-align:center; font-weight:500; font-size:28px; line-height:1.4; color:rgba(255,255,255,0.7); opacity:0; }
+
+  </style>
+  <div id="root" data-composition-id="04-data" data-width="1080" data-height="1920">
+
+    <div id="content">
+    <div class="kick" id="d-k"><span class="bar"></span>Nếu phải đi làm</div>
+    <div class="d-head" id="d-head">Lương làm thêm <b>tối thiểu</b></div>
+    <div class="d-blk a"><div class="d-lab" id="d-la">Làm thêm vào ngày nghỉ lễ</div><div class="d-num" id="d-na">0%</div></div>
+    <div class="d-mid"><div class="hdiv" id="d-div"></div><div class="d-vs" id="d-vs">VS</div></div>
+    <div class="d-blk b"><div class="d-lab" id="d-lb">Làm thêm vào ngày nghỉ hằng tuần</div><div class="d-num" id="d-nb">0%</div></div>
+    <div class="d-note" id="d-note">Mức tối thiểu, chưa kể tiền lương ngày lễ<br>với người hưởng lương theo ngày</div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo('#d-k',{autoAlpha:0,x:-16},{autoAlpha:1,x:0,duration:0.4,ease:'power2.out'},0.02);
+    tl.fromTo('#d-head',{autoAlpha:0,y:20},{autoAlpha:1,y:0,duration:0.45,ease:'power3.out'},0.1);
+    tl.fromTo('#d-la',{autoAlpha:0,y:16},{autoAlpha:1,y:0,duration:0.4,ease:'power2.out'},0.3);
+    tl.fromTo('#d-na',{autoAlpha:0,scale:0.85},{autoAlpha:1,scale:1,duration:0.45,ease:'power3.out'},0.45);
+    (function(){var o={v:0};var el=document.querySelector('#d-na');tl.to(o,{v:300,duration:2.68,ease:'power2.out',onUpdate:function(){var v=Math.round(o.v);el.textContent=v+'%';}},0.50);})();
+
+    tl.to('#d-div',{scaleX:1,duration:0.6,ease:'power2.out'},0.6);
+    tl.fromTo('#d-vs',{autoAlpha:0,scale:0.5},{autoAlpha:1,scale:1,duration:0.35,ease:'back.out(2)'},0.8);
+    tl.fromTo('#d-lb',{autoAlpha:0,y:16},{autoAlpha:1,y:0,duration:0.4,ease:'power2.out'},0.95);
+    tl.fromTo('#d-nb',{autoAlpha:0,scale:0.85},{autoAlpha:1,scale:1,duration:0.45,ease:'power3.out'},1.05);
+    (function(){var o={v:0};var el=document.querySelector('#d-nb');tl.to(o,{v:200,duration:3.54,ease:'power2.out',onUpdate:function(){var v=Math.round(o.v);el.textContent=v+'%';}},1.10);})();
+
+    tl.to('#d-vs',{keyframes:[{scale:1.18,duration:0.2,ease:'power2.out'},{scale:1,duration:0.3,ease:'power2.in'}]},3.23);
+    tl.to('#d-vs',{keyframes:[{scale:1.18,duration:0.2,ease:'power2.out'},{scale:1,duration:0.3,ease:'power2.in'}]},4.69);
+    tl.fromTo('#d-note',{autoAlpha:0,y:16},{autoAlpha:1,y:0,duration:0.45,ease:'power2.out'},5.04);
+
+    window.__timelines['04-data'] = tl;
+  </script>
+</template>
