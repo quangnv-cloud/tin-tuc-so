@@ -1,0 +1,7 @@
+Chơi thiếu người từ phút hai mươi mốt, Công an Hà Nội thua Kashiwa Reysol không - năm, trận thua đậm nhất của đội ở Champions League châu Á.
+Tối một tháng mười hai, ở lượt thứ sáu vòng phân hạng, đội bóng của huấn luyện viên Mano Polking làm khách trên sân của Kashiwa Reysol tại Nhật Bản, chỉ một tuần sau khi thắng Vissel Kobe ba - một.
+Hai đội thi đấu ngang ngửa trong hai mươi phút đầu. Nhưng ở phút hai mươi mốt, Hoàng Văn Toản phạm lỗi với Mao Hosoya khi tiền đạo này thoát xuống, và nhận thẻ đỏ trực tiếp. Từ đó, Kashiwa ghi năm bàn, trong đó Hosoya lập cú đúp.
+Sau sáu lượt trận, Công an Hà Nội có bảy điểm, hiệu số âm sáu, tụt xuống thứ mười một trên mười sáu đội khu vực miền Đông. Chỉ tám đội dẫn đầu mỗi khu vực giành vé vào vòng mười sáu đội.
+Đây là lần thứ hai đội làm khách tại Nhật Bản ở vòng này. Lần đầu, Công an Hà Nội thua Gamba Osaka một - bốn, trận thua đậm nhất trước đó. Còn Kashiwa Reysol từng vô địch Nhật Bản năm hai nghìn không trăm mười một, và đang đứng thứ hai giải quốc nội mùa này.
+Công an Hà Nội còn hai trận, tiếp Beijing Guoan của Trung Quốc và làm khách Johor Darul Tazim của Malaysia, vào tháng hai năm hai nghìn không trăm hai mươi bảy. Trước đó, tháng mười hai của đội dày đặc với năm trận V-League và một trận Cúp câu lạc bộ Đông Nam Á.
+Theo bạn, trận thua không - năm chỉ là tai nạn sau tấm thẻ đỏ, hay cho thấy khoảng cách thật với bóng đá Nhật Bản? Hãy để lại bình luận quan điểm của bạn.

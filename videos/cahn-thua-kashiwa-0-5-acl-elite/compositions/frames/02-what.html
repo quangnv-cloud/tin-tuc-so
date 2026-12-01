@@ -1,0 +1,79 @@
+<template>
+  <style>
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+
+#root { position:absolute; inset:0; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#fff; background:transparent; font-variant-numeric:tabular-nums; }
+#content { position:absolute; inset:0; transform-origin:50% 45%; }
+.kick { position:absolute; left:64px; top:300px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.credit { position:absolute; right:14px; bottom:12px; padding:5px 10px; border-radius:6px; background:rgba(11,14,20,0.78); font-weight:500; font-size:18px; color:rgba(255,255,255,0.9); }
+.cutflash { position:absolute; inset:0; z-index:6; pointer-events:none; opacity:0; background:linear-gradient(180deg, rgba(255,90,31,0.4), rgba(255,68,56,0.18)); }
+.vdiv { position:absolute; width:4px; border-radius:2px; background:linear-gradient(180deg, rgba(255,90,31,0), #FF5A1F 18%, #FF5A1F 82%, rgba(255,90,31,0)); transform-origin:50% 50%; transform:scaleY(0); box-shadow:0 0 18px rgba(255,90,31,0.45); }
+.hdiv { position:absolute; height:4px; border-radius:2px; background:linear-gradient(90deg, rgba(255,90,31,0), #FF5A1F 15%, #FF5A1F 85%, rgba(255,90,31,0)); transform-origin:50% 50%; transform:scaleX(0); box-shadow:0 0 18px rgba(255,90,31,0.45); }
+
+
+.pin { position:absolute; width:56px; height:56px; margin:-56px 0 0 -28px; transform-origin:50% 100%; opacity:0; }
+.pin::before { content:""; position:absolute; left:6px; top:2px; width:44px; height:44px; border-radius:50% 50% 50% 0; background:#FF5A1F; transform:rotate(-45deg); box-shadow:0 0 22px rgba(255,90,31,0.55); }
+.pin::after { content:""; position:absolute; left:20px; top:16px; width:16px; height:16px; border-radius:50%; background:#0B0E14; }
+.pin.red::before { background:#FF4438; box-shadow:0 0 22px rgba(255,68,56,0.55); }
+.pin.dim::before { background:rgba(255,255,255,0.45); box-shadow:none; }
+.pdot { position:absolute; width:18px; height:18px; margin:-9px 0 0 -9px; border-radius:50%; background:#FF5A1F; box-shadow:0 0 0 6px rgba(255,90,31,0.22); opacity:0; }
+.gchip { position:absolute; display:inline-flex; align-items:center; gap:12px; padding:12px 20px; border-radius:12px; background:rgba(11,14,20,0.86); border:1.5px solid rgba(255,90,31,0.75); font-weight:700; font-size:28px; color:#fff; white-space:nowrap; opacity:0; }
+.gchip .mini { position:relative; width:26px; height:30px; flex:none; }
+.gchip .mini::before { content:""; position:absolute; left:2px; top:0; width:22px; height:22px; border-radius:50% 50% 50% 0; background:#FF5A1F; transform:rotate(-45deg); }
+.gchip .mini::after { content:""; position:absolute; left:9px; top:7px; width:8px; height:8px; border-radius:50%; background:#0B0E14; }
+.gchip small { font-weight:500; font-size:22px; color:rgba(255,255,255,0.7); }
+
+.w-photo { position:absolute; left:48px; right:48px; top:380px; height:640px; border-radius:22px; overflow:hidden; background:#05070c; box-shadow:0 0 40px rgba(255,90,31,0.14); opacity:0; }
+.w-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:60% 40%; }
+.w-photo .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,14,20,0) 50%, rgba(11,14,20,0.85) 100%); }
+#w-loc { left:84px; top:930px; }
+.w-date { position:absolute; left:64px; top:1075px; display:flex; align-items:center; gap:16px; opacity:0; }
+.w-date .b { padding:10px 18px; border-radius:10px; background:#FF5A1F; color:#0B0E14; font-weight:900; font-size:30px; }
+.w-date .s { font-weight:600; font-size:30px; color:rgba(255,255,255,0.8); }
+.w-head { position:absolute; left:64px; right:64px; top:1160px; white-space:nowrap; font-weight:800; font-size:52px; line-height:1.18; color:#fff; opacity:0; }
+.w-head b { color:#FF5A1F; font-weight:900; }
+.w-prev { position:absolute; left:64px; right:64px; top:1340px; display:flex; align-items:center; gap:22px; padding:24px 28px; border-radius:16px; background:#121724; border:1.5px solid rgba(255,255,255,0.12); opacity:0; }
+.w-prev .l { font-weight:600; font-size:26px; letter-spacing:0.12em; text-transform:uppercase; color:rgba(255,255,255,0.55); }
+.w-prev .r { margin-left:auto; font-weight:800; font-size:36px; color:#fff; white-space:nowrap; }
+.w-prev .r b { color:#FF5A1F; font-weight:900; font-size:44px; margin-left:12px; }
+
+  </style>
+  <div id="root" data-composition-id="02-what" data-width="1080" data-height="1920">
+
+    <div id="content">
+    <div class="kick" id="w-k"><span class="bar"></span>Chuyện gì xảy ra</div>
+    <div class="w-photo" id="w-photo"><img src="assets/img/article-hero.jpg" alt=""><div class="shade"></div><div class="credit">Ảnh: VnExpress</div></div>
+    <div class="gchip" id="w-loc"><span class="mini"></span>Kashiwa, Nhật Bản <small>· sân khách</small></div>
+    <div class="w-date" id="w-date"><span class="b">Tối 1/12</span><span class="s">Lượt 6 · vòng phân hạng ACL Elite</span></div>
+    <div class="w-head" id="w-head">Làm khách <b>Kashiwa Reysol</b><br>đội đang đứng nhì J-League</div>
+    <div class="w-prev" id="w-prev"><span class="l">Một tuần trước</span><span class="r">Thắng Vissel Kobe<b>3–1</b></span></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo('#w-k',{autoAlpha:0,x:-16},{autoAlpha:1,x:0,duration:0.4,ease:'power2.out'},0.02);
+    tl.fromTo('#w-photo',{autoAlpha:0,y:40,scale:0.97},{autoAlpha:1,y:0,scale:1,duration:0.6,ease:'power3.out'},0.08);
+    tl.fromTo('#w-date',{autoAlpha:0,x:-30},{autoAlpha:1,x:0,duration:0.45,ease:'power2.out'},0.16);
+    tl.fromTo('#w-head',{autoAlpha:0,y:24},{autoAlpha:1,y:0,duration:0.5,ease:'power3.out'},1.96);
+    tl.fromTo('#w-loc',{autoAlpha:0,y:-40},{autoAlpha:1,y:0,duration:0.5,ease:'bounce.out'},5.06);
+    tl.to('#w-loc',{keyframes:[{scale:1.06,duration:0.18,ease:'power2.out'},{scale:1,duration:0.25,ease:'power2.in'}]},6.16);
+    tl.fromTo('#w-prev',{autoAlpha:0,y:24},{autoAlpha:1,y:0,duration:0.45,ease:'power3.out'},7.54);
+    tl.to('#w-photo img',{scale:1.06,duration:10.03,ease:'none'},0);
+
+    window.__timelines['02-what'] = tl;
+  </script>
+</template>

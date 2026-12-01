@@ -1,0 +1,118 @@
+<template>
+  <style>
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+
+#root { position:absolute; inset:0; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#fff; background:transparent; font-variant-numeric:tabular-nums; }
+#content { position:absolute; inset:0; transform-origin:50% 45%; }
+.kick { position:absolute; left:64px; top:300px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.credit { position:absolute; right:14px; bottom:12px; padding:5px 10px; border-radius:6px; background:rgba(11,14,20,0.78); font-weight:500; font-size:18px; color:rgba(255,255,255,0.9); }
+.cutflash { position:absolute; inset:0; z-index:6; pointer-events:none; opacity:0; background:linear-gradient(180deg, rgba(255,90,31,0.4), rgba(255,68,56,0.18)); }
+.vdiv { position:absolute; width:4px; border-radius:2px; background:linear-gradient(180deg, rgba(255,90,31,0), #FF5A1F 18%, #FF5A1F 82%, rgba(255,90,31,0)); transform-origin:50% 50%; transform:scaleY(0); box-shadow:0 0 18px rgba(255,90,31,0.45); }
+.hdiv { position:absolute; height:4px; border-radius:2px; background:linear-gradient(90deg, rgba(255,90,31,0), #FF5A1F 15%, #FF5A1F 85%, rgba(255,90,31,0)); transform-origin:50% 50%; transform:scaleX(0); box-shadow:0 0 18px rgba(255,90,31,0.45); }
+
+
+.pin { position:absolute; width:56px; height:56px; margin:-56px 0 0 -28px; transform-origin:50% 100%; opacity:0; }
+.pin::before { content:""; position:absolute; left:6px; top:2px; width:44px; height:44px; border-radius:50% 50% 50% 0; background:#FF5A1F; transform:rotate(-45deg); box-shadow:0 0 22px rgba(255,90,31,0.55); }
+.pin::after { content:""; position:absolute; left:20px; top:16px; width:16px; height:16px; border-radius:50%; background:#0B0E14; }
+.pin.red::before { background:#FF4438; box-shadow:0 0 22px rgba(255,68,56,0.55); }
+.pin.dim::before { background:rgba(255,255,255,0.45); box-shadow:none; }
+.pdot { position:absolute; width:18px; height:18px; margin:-9px 0 0 -9px; border-radius:50%; background:#FF5A1F; box-shadow:0 0 0 6px rgba(255,90,31,0.22); opacity:0; }
+.gchip { position:absolute; display:inline-flex; align-items:center; gap:12px; padding:12px 20px; border-radius:12px; background:rgba(11,14,20,0.86); border:1.5px solid rgba(255,90,31,0.75); font-weight:700; font-size:28px; color:#fff; white-space:nowrap; opacity:0; }
+.gchip .mini { position:relative; width:26px; height:30px; flex:none; }
+.gchip .mini::before { content:""; position:absolute; left:2px; top:0; width:22px; height:22px; border-radius:50% 50% 50% 0; background:#FF5A1F; transform:rotate(-45deg); }
+.gchip .mini::after { content:""; position:absolute; left:9px; top:7px; width:8px; height:8px; border-radius:50%; background:#0B0E14; }
+.gchip small { font-weight:500; font-size:22px; color:rgba(255,255,255,0.7); }
+
+.i-grid { position:absolute; left:0; top:0; width:1080px; height:1920px; opacity:0; }
+.i-grid line { stroke:rgba(255,255,255,0.07); stroke-width:2; }
+.i-arc { fill:none; stroke:#FF5A1F; stroke-width:4; stroke-dasharray:10 10; opacity:0; }
+.i-ctry { position:absolute; font-weight:800; font-size:22px; letter-spacing:0.28em; color:rgba(255,255,255,0.35); opacity:0; white-space:nowrap; }
+.i-city { position:absolute; font-weight:700; font-size:24px; color:#fff; white-space:nowrap; opacity:0; }
+.i-cards { position:absolute; left:64px; right:64px; top:900px; display:flex; gap:24px; }
+.i-card { flex:1; padding:22px 24px; border-radius:18px; background:rgba(18,23,36,0.94); border:2px solid rgba(255,90,31,0.75); box-shadow:0 0 40px rgba(255,90,31,0.14); opacity:0; }
+.i-card .tag { display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:22px; letter-spacing:0.12em; text-transform:uppercase; color:#FF5A1F; }
+.i-card .tag .mini { position:relative; width:20px; height:24px; }
+.i-card .tag .mini::before { content:""; position:absolute; left:1px; top:0; width:18px; height:18px; border-radius:50% 50% 50% 0; background:#FF5A1F; transform:rotate(-45deg); }
+.i-card .nm { margin-top:12px; font-weight:900; font-size:38px; line-height:1.1; color:#fff; }
+.i-card .ct { margin-top:8px; font-weight:600; font-size:26px; color:rgba(255,255,255,0.7); }
+.i-when { position:absolute; left:64px; right:64px; top:1150px; text-align:center; font-weight:800; font-size:34px; color:#fff; opacity:0; }
+.i-when b { color:#FF5A1F; }
+.i-dec { position:absolute; left:64px; right:64px; top:1220px; display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+.i-dch { position:absolute; left:64px; top:1214px; }
+.i-dc { padding:12px 16px; border-radius:12px; background:#121724; border:1.5px solid rgba(255,255,255,0.14); display:flex; flex-direction:column; gap:2px; opacity:0; }
+.i-dc .dt { font-weight:900; font-size:30px; color:#FF5A1F; }
+.i-dc .op { font-weight:700; font-size:26px; color:#fff; }
+.i-dc .cp { font-weight:600; font-size:18px; letter-spacing:0.08em; text-transform:uppercase; color:rgba(255,255,255,0.55); }
+.i-dc.cup { border-color:rgba(255,90,31,0.75); }
+
+  </style>
+  <div id="root" data-composition-id="06-impact" data-width="1080" data-height="1920">
+
+    <div id="content">
+    <svg class="i-grid" id="i-grid" viewBox="0 0 1080 1920"><line x1="64" y1="380" x2="64" y2="850" /><line x1="183" y1="380" x2="183" y2="850" /><line x1="302" y1="380" x2="302" y2="850" /><line x1="421" y1="380" x2="421" y2="850" /><line x1="540" y1="380" x2="540" y2="850" /><line x1="659" y1="380" x2="659" y2="850" /><line x1="778" y1="380" x2="778" y2="850" /><line x1="897" y1="380" x2="897" y2="850" /><line x1="1016" y1="380" x2="1016" y2="850" /><line x1="64" y1="380" x2="1016" y2="380" /><line x1="64" y1="498" x2="1016" y2="498" /><line x1="64" y1="615" x2="1016" y2="615" /><line x1="64" y1="732" x2="1016" y2="732" /><line x1="64" y1="850" x2="1016" y2="850" />
+      <path class="i-arc" id="i-arc1" d="M462,424 Q467,525 233,626"/>
+      <path class="i-arc" id="i-arc2" d="M233,626 Q351,730 189,834"/>
+    </svg>
+    <div class="kick" id="i-k"><span class="bar"></span>Chặng còn lại</div>
+    <div class="i-ctry" id="i-c1" style="left:422px;top:504px;">TRUNG QUỐC</div>
+    <div class="i-ctry" id="i-c2" style="left:273px;top:656px;">VIỆT NAM</div>
+    <div class="i-ctry" id="i-c3" style="left:339px;top:824px;">MALAYSIA</div>
+    <div class="i-ctry" id="i-c4" style="left:782px;top:497px;">NHẬT BẢN</div>
+    <div class="pdot" id="i-hn" style="left:233px;top:626px;"></div>
+    <div class="i-city" id="i-hnl" style="left:103px;top:610px;">Hà Nội</div>
+    <div class="pin" id="i-bj" style="left:462px;top:424px;"></div>
+    <div class="i-city" id="i-bjl" style="left:498px;top:384px;">Bắc Kinh</div>
+    <div class="pin" id="i-jb" style="left:189px;top:834px;"></div>
+    <div class="i-city" id="i-jbl" style="left:225px;top:794px;">Johor</div>
+    <div class="pin dim" id="i-ks" style="left:972px;top:467px;"></div>
+    <div class="i-cards">
+      <div class="i-card" id="i-cd1"><div class="tag"><span class="mini"></span>Sân nhà</div><div class="nm">Beijing Guoan</div><div class="ct">Trung Quốc</div></div>
+      <div class="i-card" id="i-cd2"><div class="tag"><span class="mini"></span>Sân khách</div><div class="nm">Johor Darul Ta'zim</div><div class="ct">Malaysia</div></div>
+    </div>
+    <div class="i-when" id="i-when">Cả 2 trận diễn ra vào <b>tháng 2/2027</b></div>
+    <div class="i-dec"><div class="i-dc" id="i-dc0"><span class="dt">6/12</span><span class="op">Ninh Bình</span><span class="cp">V-League</span></div><div class="i-dc cup" id="i-dc1"><span class="dt">10/12</span><span class="op">Svay Rieng</span><span class="cp">Cup CLB ĐNÁ</span></div><div class="i-dc" id="i-dc2"><span class="dt">13/12</span><span class="op">HAGL</span><span class="cp">V-League</span></div><div class="i-dc" id="i-dc3"><span class="dt">17/12</span><span class="op">Hải Phòng</span><span class="cp">V-League</span></div><div class="i-dc" id="i-dc4"><span class="dt">21/12</span><span class="op">Đà Nẵng</span><span class="cp">V-League</span></div><div class="i-dc" id="i-dc5"><span class="dt">25/12</span><span class="op">Bắc Ninh</span><span class="cp">V-League</span></div></div>
+    </div>
+    <div class="cutflash" id="cutflash"></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo('#i-grid',{autoAlpha:0},{autoAlpha:1,duration:0.8},0);
+    tl.fromTo('#i-k',{autoAlpha:0,x:-16},{autoAlpha:1,x:0,duration:0.4,ease:'power2.out'},0.02);
+    tl.fromTo('.i-ctry',{autoAlpha:0},{autoAlpha:1,duration:0.5,stagger:0.1},0.2);
+    tl.fromTo('#i-hn',{autoAlpha:0,scale:0},{autoAlpha:1,scale:1,duration:0.4,ease:'back.out(2)'},0.3);
+    tl.fromTo('#i-hnl',{autoAlpha:0},{autoAlpha:1,duration:0.4},0.4);
+    tl.fromTo('#i-ks',{autoAlpha:0,y:-40},{autoAlpha:0.8,y:0,duration:0.4,ease:'bounce.out'},0.5);
+    tl.fromTo('#i-bj',{autoAlpha:0,y:-60},{autoAlpha:1,y:0,duration:0.5,ease:'bounce.out'},1.38);
+    tl.fromTo('#i-bjl',{autoAlpha:0},{autoAlpha:1,duration:0.3},1.58);
+    tl.fromTo('#i-arc1',{autoAlpha:0},{autoAlpha:1,duration:0.5},1.78);
+    tl.fromTo('#i-cd1',{autoAlpha:0,x:-80},{autoAlpha:1,x:0,duration:0.5,ease:'power3.out'},1.58);
+    tl.fromTo('#i-jb',{autoAlpha:0,y:-60},{autoAlpha:1,y:0,duration:0.5,ease:'bounce.out'},2.98);
+    tl.fromTo('#i-jbl',{autoAlpha:0},{autoAlpha:1,duration:0.3},3.18);
+    tl.fromTo('#i-arc2',{autoAlpha:0},{autoAlpha:1,duration:0.5},3.38);
+    tl.fromTo('#i-cd2',{autoAlpha:0,x:80},{autoAlpha:1,x:0,duration:0.5,ease:'power3.out'},3.18);
+    tl.fromTo('#i-when',{autoAlpha:0,y:16},{autoAlpha:1,y:0,duration:0.4,ease:'power2.out'},5.16);
+    tl.fromTo('.i-dc',{autoAlpha:0,y:24},{autoAlpha:1,y:0,duration:0.32,stagger:0.18,ease:'back.out(1.6)'},7.28);
+    tl.to('#i-dc1',{keyframes:[{scale:1.07,duration:0.18},{scale:1,duration:0.25}]},10.78);
+    tl.fromTo('#cutflash',{opacity:0},{opacity:0.55,duration:0.05,ease:'none'},6.88);
+    tl.to('#cutflash',{opacity:0,duration:0.16,ease:'power1.in'},6.94);
+    tl.fromTo('#content',{scale:1},{scale:0.986,duration:0.06,ease:'power1.out'},6.88);
+    tl.to('#content',{scale:1,duration:0.14,ease:'power2.out'},6.96);
+
+
+    window.__timelines['06-impact'] = tl;
+  </script>
+</template>
