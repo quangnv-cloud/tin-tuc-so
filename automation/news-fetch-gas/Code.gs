@@ -757,6 +757,13 @@ function doGet(e) {
  * duplicate Reel live on the Facebook Page. Pass {"force": true} in the
  * request body to bypass this and publish anyway (for a genuine deliberate
  * re-post).
+ *
+ * AUTH (added 2026-12-01): every POST must carry {"key": "<ROUTINE_KEY>"}, the
+ * shared secret stored in Script Properties. The exec URL used to be committed
+ * to this public repo and doPost had no check, so anyone holding the URL could
+ * publish or delete posts with the Page/channel tokens. Fails closed: if
+ * ROUTINE_KEY is not set, every POST is refused. Run setupRoutineKey() once in
+ * the editor to create it. GET (read-only news list / article / image) stays open.
  */
 function doPost(e) {
   var body;
@@ -766,6 +773,17 @@ function doPost(e) {
     return ContentService.createTextOutput(JSON.stringify({ ok: false, error: 'bad json' }))
       .setMimeType(ContentService.MimeType.JSON);
   }
+
+  var expectedKey = PropertiesService.getScriptProperties().getProperty('ROUTINE_KEY');
+  if (!expectedKey) {
+    return ContentService.createTextOutput(JSON.stringify({ ok: false, error: 'server not configured: ROUTINE_KEY missing' }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+  if (!body || typeof body.key !== 'string' || !constantTimeEquals_(body.key, expectedKey)) {
+    return ContentService.createTextOutput(JSON.stringify({ ok: false, error: 'unauthorized' }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+  delete body.key; // never let the secret reach logPost_ or any downstream log
 
   if (body.action === 'publish_facebook') {
     if (!body.video_url) {
@@ -1195,6 +1213,32 @@ function doPost(e) {
 
   return ContentService.createTextOutput(JSON.stringify({ ok: false, error: 'id not found' }))
     .setMimeType(ContentService.MimeType.JSON);
+}
+
+// ---- POST auth -------------------------------------------------------------
+
+// Compares two strings without returning early on the first differing char.
+function constantTimeEquals_(a, b) {
+  if (a.length !== b.length) return false;
+  var diff = 0;
+  for (var i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
+
+// Run ONCE from the editor (dropdown → setupRoutineKey → Run). Creates a random
+// ROUTINE_KEY in Script Properties if none exists, then prints it to the
+// execution log so the owner can copy it into the cloud environment variable
+// TTS_ROUTINE_KEY. Running it again only re-prints the existing key; to rotate,
+// delete the property first. Only editors of this project can see the log.
+function setupRoutineKey() {
+  var props = PropertiesService.getScriptProperties();
+  var key = props.getProperty('ROUTINE_KEY');
+  if (!key) {
+    key = (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, '');
+    props.setProperty('ROUTINE_KEY', key);
+    Logger.log('Created new ROUTINE_KEY.');
+  }
+  Logger.log('ROUTINE_KEY = %s', key);
 }
 
 // ---- Facebook publish (Feed + Reels) ---------------------------------------

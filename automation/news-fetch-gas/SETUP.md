@@ -25,7 +25,11 @@ Deploy bằng **Gmail cá nhân** `minhanhh1108@gmail.com` (cùng tài khoản 2
 5. Dropdown → `installHourlyTrigger` → **Run** một lần (lịch chạy `fetchAndStore` mỗi giờ).
 6. **Triển khai → Tùy chọn triển khai mới** → Web app · Execute as **Me** · Who has access
    **Anyone** → Deploy → copy **exec URL**.
-   Đã deploy (08/09/2026, Phiên bản 2): `https://script.google.com/macros/s/AKfycbzDb2gLI8f2KBOMH1R6hgQdNkGoFa5BlEf5SUY8aOYQ5jF_bVK6G5bck8i7pVRopV0FlQ/exec`
+   **KHÔNG ghi exec URL vào repo** (repo công khai). Lưu URL vào biến môi trường `TTS_EXEC_URL` của
+   cloud environment chạy routine. (URL cũ deploy 08/09/2026 đã lộ công khai → phải lưu trữ/archive.)
+6b. Dropdown hàm → `setupRoutineKey` → **Run** một lần → mở Nhật ký thực thi, copy giá trị `ROUTINE_KEY`
+   → dán vào biến môi trường `TTS_ROUTINE_KEY` của cloud environment. Mọi POST thiếu key này bị từ chối;
+   chưa chạy bước này thì MỌI POST đều bị từ chối (fail-closed).
 7. Mở exec URL ở tab ẩn danh → thấy `{"items":[...]}`. Thử `?category=trend` và `?category=news`.
    *(Test bằng `curl` từ máy cá nhân VN có thể trả 403 do ISP chặn `script.google.com` — verify từ
    cloud sandbox mới chính xác.)*
@@ -40,6 +44,7 @@ vào bất kỳ field cấu hình nào (kể cả Script Properties)** dù ngư�
 | Tên | Giá trị | Ai nhập |
 |---|---|---|
 | `SPREADSHEET_ID` | tự tạo ở bước 4 — không cần nhập tay | (tự động) |
+| `ROUTINE_KEY` | khóa bảo vệ `doPost`, tự tạo bằng hàm `setupRoutineKey` (bước 6b) | người dùng chạy hàm |
 | `FB_PAGE_ACCESS_TOKEN` | System User token của Fanpage Tin Tức Số (không hết hạn), quyền `pages_manage_posts` · `pages_read_engagement` · `pages_show_list` | người dùng |
 | `FB_PAGE_ID` | ID Fanpage Tin Tức Số | người dùng |
 | `YOUTUBE_CLIENT_ID` | OAuth client (có thể **dùng lại** client "CNS YouTube Publisher" của Công Nghệ Số) | người dùng |
