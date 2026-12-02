@@ -16,7 +16,8 @@ Bạn đang tự động sản xuất 1 video tin nóng / trending trong ngày c
   - videos/CONSTRUCTION-STYLES.md
   - automation/policy/COMPLIANCE-GATE.md  (GATE A/B/C — bản tuyến này đã siết chặt)
 
-`<EXEC>` = https://script.google.com/macros/s/AKfycbzDb2gLI8f2KBOMH1R6hgQdNkGoFa5BlEf5SUY8aOYQ5jF_bVK6G5bck8i7pVRopV0FlQ/exec
+`<EXEC>` = giá trị biến môi trường `TTS_EXEC_URL` (exec URL của Apps Script "TTS News Fetch"). KHÔNG ghi URL này vào bất kỳ file nào trong repo, COMPLIANCE.md hay tóm tắt cuối.
+`<KEY>` = giá trị biến môi trường `TTS_ROUTINE_KEY`. **MỌI lệnh POST tới `<EXEC>` phải có trường `"key"` trong body JSON** (vd python: `body["key"] = os.environ["TTS_ROUTINE_KEY"]`) — thiếu key, Apps Script trả `{"ok":false,"error":"unauthorized"}` và không làm gì. GET không cần key. KHÔNG in key ra màn hình, KHÔNG ghi key vào file nào. Đầu run kiểm tra `[ -n "$TTS_EXEC_URL" ] && [ -n "$TTS_ROUTINE_KEY" ]`; thiếu một trong hai → DỪNG ngay, báo "thiếu TTS_EXEC_URL / TTS_ROUTINE_KEY". Gặp `unauthorized` → DỪNG, không thử lại.
 `<REPO>` = quangnv-cloud/tin-tuc-so (nhánh master)
 
 Thực hiện đúng trình tự trong videos/PRODUCTION-WORKFLOW.md, cụ thể:
