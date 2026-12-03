@@ -1,0 +1,97 @@
+<template>
+  <style>
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+
+#root { position:absolute; inset:0; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#fff; background:transparent; font-variant-numeric:tabular-nums; }
+#content { position:absolute; inset:0; transform-origin:50% 45%; }
+.kick { position:absolute; left:64px; top:300px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.credit { position:absolute; right:14px; bottom:12px; padding:5px 10px; border-radius:6px; background:rgba(11,14,20,0.78); font-weight:500; font-size:18px; color:rgba(255,255,255,0.9); }
+.cutflash { position:absolute; inset:0; z-index:6; pointer-events:none; opacity:0; background:linear-gradient(180deg, rgba(255,90,31,0.4), rgba(255,68,56,0.18)); }
+.ring { display:block; overflow:visible; }
+.ring .trk { fill:none; stroke:rgba(255,255,255,0.10); }
+.ring .arc { fill:none; stroke-linecap:round; opacity:0; }
+.glow { box-shadow:0 0 40px rgba(255,90,31,0.14); }
+
+
+.c-lab { position:absolute; left:64px; font-weight:700; font-size:28px; color:rgba(255,255,255,0.75); opacity:0; }
+.c-lab b { color:#fff; font-weight:800; } .c-lab.o b { color:#FF5A1F; }
+.c-row { position:absolute; left:64px; right:64px; display:flex; justify-content:space-between; opacity:0; }
+.c-g { position:relative; width:150px; height:150px; }
+.c-n { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-weight:900; font-size:54px; color:#fff; }
+.c-n.off { color:rgba(255,255,255,0.28); }
+.c-sub { position:absolute; left:64px; right:64px; display:flex; justify-content:space-between; font-weight:600; font-size:20px; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.45); opacity:0; }
+.c-sub span { width:150px; text-align:center; }
+.c-stat { position:absolute; left:64px; right:64px; top:1000px; display:flex; gap:24px; }
+.c-box { flex:1; padding:26px 28px; border-radius:20px; background:rgba(18,23,36,0.85); border:1.5px solid rgba(255,90,31,0.55); opacity:0; }
+.c-box .k { font-weight:700; font-size:22px; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.6); }
+.c-box .v { margin-top:8px; font-weight:900; font-size:76px; line-height:1; color:#FF5A1F; }
+.c-box .v small { font-size:34px; color:#fff; font-weight:800; }
+.c-box .s { margin-top:10px; font-weight:600; font-size:22px; color:rgba(255,255,255,0.65); }
+.c-nn2 { position:absolute; left:64px; right:64px; top:1290px; display:flex; align-items:center; gap:22px; padding:26px 30px; border-radius:20px; background:rgba(255,90,31,0.10); border:1.5px solid rgba(255,90,31,0.45); opacity:0; }
+.c-nn2 .p { width:54px; height:54px; flex:none; border-radius:50%; border:5px solid #FF5A1F; display:flex; align-items:center; justify-content:center; font-weight:900; font-size:26px; color:#FF5A1F; }
+.c-nn2 .t { font-weight:700; font-size:34px; line-height:1.25; color:#fff; }
+.c-nn2 .t b { color:#FF5A1F; }
+
+  </style>
+  <div id="root" data-composition-id="05-context" data-width="1080" data-height="1920">
+
+    <div id="content">
+    <div class="kick" id="c-kick"><span class="bar"></span>Tiếng Anh bắt buộc ở tiểu học</div>
+    <div class="c-lab" id="c-la" style="top:372px">Hiện nay · bắt buộc từ lớp 3 · <b>3/5 năm</b></div>
+    <div class="c-row" id="c-ra" style="top:425px"><div class="c-g" id="cga1"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="ca1" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FFFFFF" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n off">1</span></div><div class="c-g" id="cga2"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="ca2" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FFFFFF" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n off">2</span></div><div class="c-g" id="cga3"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="ca3" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FFFFFF" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n">3</span></div><div class="c-g" id="cga4"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="ca4" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FFFFFF" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n">4</span></div><div class="c-g" id="cga5"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="ca5" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FFFFFF" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n">5</span></div></div>
+    <div class="c-lab o" id="c-lb" style="top:640px">Từ năm học 2028–2029 · <b>5/5 năm</b></div>
+    <div class="c-row" id="c-rb" style="top:693px"><div class="c-g" id="cgb1"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="cb1" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FF5A1F" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n">1</span></div><div class="c-g" id="cgb2"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="cb2" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FF5A1F" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n">2</span></div><div class="c-g" id="cgb3"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="cb3" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FF5A1F" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n">3</span></div><div class="c-g" id="cgb4"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="cb4" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FF5A1F" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n">4</span></div><div class="c-g" id="cgb5"><svg class="ring " width="150" height="150" viewBox="0 0 150 150"><circle class="trk" cx="75.0" cy="75.0" r="69.0" stroke-width="12"/><circle class="arc" id="cb5" cx="75.0" cy="75.0" r="69.0" stroke-width="12" stroke="#FF5A1F" stroke-dasharray="433.5" stroke-dashoffset="433.5" transform="rotate(-90 75.0 75.0)"/></svg><span class="c-n">5</span></div></div>
+    <div class="c-sub" id="c-sub" style="top:858px"><span>Lớp 1</span><span>Lớp 2</span><span>Lớp 3</span><span>Lớp 4</span><span>Lớp 5</span></div>
+    <div class="c-stat">
+      <div class="c-box" id="c-b1"><div class="k">Số năm bắt buộc</div><div class="v">3 → 5 <small>năm</small></div><div class="s">ở bậc tiểu học</div></div>
+      <div class="c-box" id="c-b2"><div class="k">Tổng thời lượng</div><div class="v"><span id="c-560">0</span> <small>tiết</small></div><div class="s">70 + 70 + 140 × 3</div></div>
+    </div>
+    <div class="c-nn2" id="c-nn2"><span class="p">2</span><div class="t">Từ <b>lớp 6</b>: chọn thêm <b>Ngoại ngữ 2</b> theo nguyện vọng</div></div>
+    </div>
+    <div class="cutflash" id="cutflash"></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo('#c-kick',{autoAlpha:0,x:-16},{autoAlpha:1,x:0,duration:0.4,ease:'power2.out'},0.05);
+    tl.fromTo('#c-la',{autoAlpha:0,y:10},{autoAlpha:1,y:0,duration:0.4,ease:'power2.out'},0.04);
+    tl.fromTo('#c-ra',{autoAlpha:0,y:20},{autoAlpha:1,y:0,duration:0.45,ease:'power2.out'},0.14);
+    tl.fromTo('#cutflash',{opacity:0},{opacity:0.55,duration:0.05,ease:'none'},2.23);
+    tl.to('#cutflash',{opacity:0,duration:0.16,ease:'power1.in'},2.29);
+    tl.fromTo('#content',{scale:1},{scale:0.986,duration:0.06,ease:'power1.out'},2.23);
+    tl.to('#content',{scale:1,duration:0.14,ease:'power2.out'},2.31);
+
+    tl.fromTo('#c-lb',{autoAlpha:0,y:10},{autoAlpha:1,y:0,duration:0.4,ease:'power2.out'},2.48);
+    tl.fromTo('#c-rb',{autoAlpha:0,y:20},{autoAlpha:1,y:0,duration:0.45,ease:'power2.out'},2.58);
+    tl.fromTo('#c-sub',{autoAlpha:0},{autoAlpha:1,duration:0.4},2.88);
+    tl.fromTo('#cb1',{opacity:0,strokeDashoffset:433.5},{opacity:1,strokeDashoffset:0.0,duration:0.6,ease:'power2.out'},2.78);
+    tl.fromTo('#cb2',{opacity:0,strokeDashoffset:433.5},{opacity:1,strokeDashoffset:0.0,duration:0.6,ease:'power2.out'},2.94);
+    tl.fromTo('#ca3',{opacity:0,strokeDashoffset:433.5},{opacity:1,strokeDashoffset:0.0,duration:0.6,ease:'power2.out'},0.54);
+    tl.fromTo('#cb3',{opacity:0,strokeDashoffset:433.5},{opacity:1,strokeDashoffset:0.0,duration:0.6,ease:'power2.out'},3.10);
+    tl.fromTo('#ca4',{opacity:0,strokeDashoffset:433.5},{opacity:1,strokeDashoffset:0.0,duration:0.6,ease:'power2.out'},0.72);
+    tl.fromTo('#cb4',{opacity:0,strokeDashoffset:433.5},{opacity:1,strokeDashoffset:0.0,duration:0.6,ease:'power2.out'},3.26);
+    tl.fromTo('#ca5',{opacity:0,strokeDashoffset:433.5},{opacity:1,strokeDashoffset:0.0,duration:0.6,ease:'power2.out'},0.90);
+    tl.fromTo('#cb5',{opacity:0,strokeDashoffset:433.5},{opacity:1,strokeDashoffset:0.0,duration:0.6,ease:'power2.out'},3.42);
+
+    tl.fromTo('#c-b1',{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:0.45,ease:'power3.out'},3.68);
+    tl.fromTo('#c-b2',{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:0.45,ease:'power3.out'},5.40);
+    (function(){var o={v:0};var el=document.querySelector('#c-560');tl.to(o,{v:560,duration:0.9,ease:'power2.out',onUpdate:function(){var v=Math.round(o.v);el.textContent=v;}},5.50);})();
+
+    tl.fromTo('#c-nn2',{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:0.5,ease:'power3.out'},6.80);
+
+    window.__timelines['05-context'] = tl;
+  </script>
+</template>
