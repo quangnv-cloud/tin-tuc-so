@@ -1,0 +1,84 @@
+<template>
+  <style>
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+
+#root { position:absolute; inset:0; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#fff; background:transparent; font-variant-numeric:tabular-nums; }
+#content { position:absolute; inset:0; transform-origin:50% 45%; }
+.kick { position:absolute; left:64px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.credit { position:absolute; right:14px; bottom:12px; padding:5px 10px; border-radius:6px; background:rgba(11,14,20,0.78); font-weight:500; font-size:22px; color:rgba(255,255,255,0.9); }
+.glow { box-shadow:0 0 40px rgba(255,90,31,0.14); }
+/* ---- terminal board pieces ---- */
+.term { position:absolute; background:#121724; border:1.5px solid rgba(255,255,255,0.12); border-radius:16px; opacity:0; }
+.term-h { display:flex; align-items:center; justify-content:space-between; padding:18px 28px; border-bottom:1.5px solid rgba(255,255,255,0.10); }
+.term-h .t { font-weight:700; font-size:24px; letter-spacing:0.18em; text-transform:uppercase; color:rgba(255,255,255,0.62); }
+.term-h .live { display:flex; align-items:center; gap:10px; font-weight:800; font-size:22px; letter-spacing:0.16em; color:#FF5A1F; }
+.term-h .live i { width:10px; height:10px; border-radius:50%; background:#FF5A1F; display:block; }
+.grid-bg { position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,0.045) 1.5px, transparent 1.5px), linear-gradient(90deg, rgba(255,255,255,0.045) 1.5px, transparent 1.5px); background-size:90px 90px; opacity:0; }
+.tri-up { display:inline-block; width:0; height:0; border-left:13px solid transparent; border-right:13px solid transparent; border-bottom:20px solid #FF5A1F; }
+.tri-dn { display:inline-block; width:0; height:0; border-left:13px solid transparent; border-right:13px solid transparent; border-top:20px solid #FF4438; }
+.ln-draw { fill:none; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:2400; stroke-dashoffset:2400; opacity:0; }
+
+
+.w-photo { position:absolute; left:64px; right:64px; top:300px; height:470px; border-radius:18px; overflow:hidden; opacity:0; }
+.w-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:30% 40%; }
+.w-strip { position:absolute; left:64px; right:64px; top:790px; height:46px; display:flex; align-items:center; gap:30px; padding:0 18px; border-top:1.5px solid rgba(255,90,31,0.6); border-bottom:1.5px solid rgba(255,90,31,0.6); overflow:hidden; opacity:0; }
+.w-strip span { font-weight:700; font-size:20px; letter-spacing:0.14em; color:rgba(255,255,255,0.45); white-space:nowrap; }
+.w-strip span b { color:#FF5A1F; font-weight:800; }
+.w-head { position:absolute; left:64px; right:64px; top:930px; font-weight:900; font-size:62px; line-height:1.12; color:#fff; }
+.w-head .ln { overflow:hidden; } .w-head .ln > span { display:block; white-space:nowrap; }
+.w-head .o { color:#FF5A1F; }
+.w-chip { position:absolute; right:64px; top:866px; display:inline-flex; align-items:center; gap:10px; padding:8px 18px; border-radius:100px; background:#FF5A1F; font-weight:800; font-size:24px; color:#0B0E14; opacity:0; }
+.w-cell { position:absolute; width:468px; height:170px; padding:22px 28px; border-radius:14px; background:#121724; border:1.5px solid rgba(255,90,31,0.55); opacity:0; }
+.w-cell .cd { display:flex; align-items:center; justify-content:space-between; font-weight:800; font-size:24px; letter-spacing:0.2em; color:rgba(255,255,255,0.5); }
+.w-cell .nm { margin-top:12px; font-weight:900; font-size:46px; line-height:1.05; color:#fff; white-space:nowrap; }
+.w-cell .st { margin-top:10px; font-weight:600; font-size:24px; color:#FF5A1F; }
+
+  </style>
+  <div id="root" data-composition-id="02-what" data-width="1080" data-height="1920">
+  <div class="grid-bg" id="gbg-02-what"></div>
+  <div id="content">
+
+    <div class="w-photo glow" id="w-photo"><img src="assets/img/article-hero.jpg" alt=""><div class="credit">Ảnh: Tuổi Trẻ</div></div>
+    <div class="w-strip" id="w-strip"><span>SÔNG HỒNG <b>+4</b></span><span>BTR ▲</span><span>MĐG ▲</span><span>CKH ▲</span><span>TXA ▲</span><span>QH 100 NĂM</span><span>HN·GTVT</span></div>
+    <div class="kick" id="w-kick" style="top:875px"><span class="bar"></span>Chuyện gì xảy ra</div>
+    <div class="w-chip" id="w-chip">Đang lấy ý kiến</div>
+    <div class="w-head">
+      <div class="ln"><span id="w-h1">Đề xuất xây mới</span></div>
+      <div class="ln"><span id="w-h2"><span class="o">4 cầu</span> qua sông Hồng</span></div>
+    </div>
+    <div class="w-cell glow" id="wc0" style="left:64px;top:1150px"><div class="cd">BTR<span class="tri-up"></span></div><div class="nm">Cầu Bát Tràng</div><div class="st">Đề xuất xây mới</div></div><div class="w-cell glow" id="wc1" style="left:548px;top:1150px"><div class="cd">MĐG<span class="tri-up"></span></div><div class="nm">Cầu Mai Động</div><div class="st">Đề xuất xây mới</div></div><div class="w-cell glow" id="wc2" style="left:64px;top:1340px"><div class="cd">CKH<span class="tri-up"></span></div><div class="nm">Cầu Cự Khối</div><div class="st">Đề xuất xây mới</div></div><div class="w-cell glow" id="wc3" style="left:548px;top:1340px"><div class="cd">TXA<span class="tri-up"></span></div><div class="nm">Cầu Tàm Xá</div><div class="st">Đề xuất xây mới</div></div>
+
+  </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#gbg-02-what',{opacity:0},{opacity:1,duration:0.6,ease:'none'},0.05);
+
+    tl.fromTo('#w-photo',{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:0.6,ease:'power3.out'},0.05);
+    tl.to('#w-photo img',{scale:1.08,duration:7.34,ease:'none'},0);
+    tl.fromTo('#w-strip',{autoAlpha:0,clipPath:'inset(0 100% 0 0)'},{autoAlpha:1,clipPath:'inset(0 0% 0 0)',duration:0.7,ease:'power2.inOut'},0.35);
+    tl.to('#w-strip span',{x:-120,duration:7.34,ease:'none'},0.35);
+    tl.fromTo('#w-kick',{autoAlpha:0,x:-20,y:0},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},0.50);
+    tl.fromTo('#w-chip',{autoAlpha:0,scale:0.9},{autoAlpha:1,scale:1,duration:0.42,ease:'back.out(1.6)'},1.06);
+    tl.fromTo('#w-h1',{yPercent:118},{yPercent:0,duration:0.55,ease:'power4.out'},1.88);
+    tl.fromTo('#w-h2',{yPercent:118},{yPercent:0,duration:0.55,ease:'power4.out'},2.28);
+    tl.fromTo('#wc0',{autoAlpha:0,scale:0.9},{autoAlpha:1,scale:1,duration:0.42,ease:'back.out(1.6)'},4.26);
+    tl.fromTo('#wc1',{autoAlpha:0,scale:0.9},{autoAlpha:1,scale:1,duration:0.42,ease:'back.out(1.6)'},4.94);
+    tl.fromTo('#wc2',{autoAlpha:0,scale:0.9},{autoAlpha:1,scale:1,duration:0.42,ease:'back.out(1.6)'},5.44);
+    tl.fromTo('#wc3',{autoAlpha:0,scale:0.9},{autoAlpha:1,scale:1,duration:0.42,ease:'back.out(1.6)'},5.98);
+
+    window.__timelines['02-what'] = tl;
+  </script>
+</template>

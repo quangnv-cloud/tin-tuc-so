@@ -1,0 +1,99 @@
+<template>
+  <style>
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+
+#root { position:absolute; inset:0; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#fff; background:transparent; font-variant-numeric:tabular-nums; }
+#content { position:absolute; inset:0; transform-origin:50% 45%; }
+.kick { position:absolute; left:64px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.credit { position:absolute; right:14px; bottom:12px; padding:5px 10px; border-radius:6px; background:rgba(11,14,20,0.78); font-weight:500; font-size:22px; color:rgba(255,255,255,0.9); }
+.glow { box-shadow:0 0 40px rgba(255,90,31,0.14); }
+/* ---- terminal board pieces ---- */
+.term { position:absolute; background:#121724; border:1.5px solid rgba(255,255,255,0.12); border-radius:16px; opacity:0; }
+.term-h { display:flex; align-items:center; justify-content:space-between; padding:18px 28px; border-bottom:1.5px solid rgba(255,255,255,0.10); }
+.term-h .t { font-weight:700; font-size:24px; letter-spacing:0.18em; text-transform:uppercase; color:rgba(255,255,255,0.62); }
+.term-h .live { display:flex; align-items:center; gap:10px; font-weight:800; font-size:22px; letter-spacing:0.16em; color:#FF5A1F; }
+.term-h .live i { width:10px; height:10px; border-radius:50%; background:#FF5A1F; display:block; }
+.grid-bg { position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,0.045) 1.5px, transparent 1.5px), linear-gradient(90deg, rgba(255,255,255,0.045) 1.5px, transparent 1.5px); background-size:90px 90px; opacity:0; }
+.tri-up { display:inline-block; width:0; height:0; border-left:13px solid transparent; border-right:13px solid transparent; border-bottom:20px solid #FF5A1F; }
+.tri-dn { display:inline-block; width:0; height:0; border-left:13px solid transparent; border-right:13px solid transparent; border-top:20px solid #FF4438; }
+.ln-draw { fill:none; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:2400; stroke-dashoffset:2400; opacity:0; }
+
+
+.i-kick { top:300px; }
+.i-net { left:64px; right:64px; top:370px; height:640px; }
+.i-row { position:absolute; left:34px; right:34px; opacity:0; }
+.i-top { display:flex; align-items:baseline; justify-content:space-between; }
+.i-top .nm { font-weight:800; font-size:40px; color:#fff; }
+.i-top .v { font-weight:900; font-size:64px; color:#FF5A1F; }
+.i-track { margin-top:8px; height:22px; border-radius:11px; background:rgba(255,255,255,0.08); overflow:hidden; }
+.i-track i { display:block; height:100%; border-radius:11px; background:linear-gradient(90deg, #FF5A1F, #FF4438); transform-origin:left; }
+.i-note { margin-top:10px; font-weight:600; font-size:24px; color:rgba(255,255,255,0.55); }
+.i-route { left:64px; right:64px; top:1050px; height:480px; }
+.i-route svg { position:absolute; left:20px; top:80px; width:912px; height:250px; }
+.i-node { opacity:0; }
+.i-lbl { position:absolute; font-weight:800; font-size:26px; color:#fff; white-space:nowrap; opacity:0; }
+.i-lbl small { display:block; font-weight:600; font-size:20px; color:rgba(255,255,255,0.55); }
+.i-out { position:absolute; left:34px; right:34px; bottom:30px; display:flex; align-items:center; gap:18px; font-weight:800; font-size:32px; color:#fff; opacity:0; white-space:nowrap; }
+.i-out b { color:#FF5A1F; }
+
+  </style>
+  <div id="root" data-composition-id="06-impact" data-width="1080" data-height="1920">
+  <div class="grid-bg" id="gbg-06-impact"></div>
+  <div id="content">
+
+    <div class="kick i-kick" id="i-kick"><span class="bar"></span>Mạng lưới vượt sông</div>
+    <div class="term i-net" id="i-net"><div class="term-h"><div class="t">Công trình vượt sông · quy hoạch</div><div class="live"><i></i>3 SÔNG</div></div>
+      <div style="position:absolute;left:0;right:0;top:100px;"><div class="i-row" style="top:0px" id="ir0"><div class="i-top"><div class="nm">Sông Hồng</div><div class="v" id="iv0">27</div></div><div class="i-track"><i id="ib0" style="width:100%"></i></div><div class="i-note">9 khai thác · 7 thi công · 11 quy hoạch</div></div><div class="i-row" style="top:180px" id="ir1"><div class="i-top"><div class="nm">Sông Đuống</div><div class="v" id="iv1">9</div></div><div class="i-track"><i id="ib1" style="width:33%"></i></div><div class="i-note">4 đang dùng · 5 quy hoạch</div></div><div class="i-row" style="top:360px" id="ir2"><div class="i-top"><div class="nm">Sông Đà</div><div class="v" id="iv2">4</div></div><div class="i-track"><i id="ib2" style="width:14%"></i></div><div class="i-note">2 đã xây · 2 quy hoạch mới</div></div></div></div>
+    <div class="term i-route glow" id="i-route"><div class="term-h"><div class="t">Đề xuất đi kèm</div><div class="live"><i></i>VÀNH ĐAI 2,5</div></div>
+      <svg viewBox="0 0 912 250">
+        <path class="ln-draw" id="i-path" d="M40 190 C 200 190, 260 70, 456 80 S 720 170, 872 60" stroke="#FF5A1F" stroke-width="10"/>
+        <circle class="i-node" id="i-n1" cx="40" cy="190" r="16" fill="#FF5A1F"/>
+        <circle class="i-node" id="i-n2" cx="456" cy="80" r="18" fill="#0B0E14" stroke="#FF5A1F" stroke-width="7"/>
+        <circle class="i-node" id="i-n3" cx="872" cy="60" r="16" fill="#FF5A1F"/>
+      </svg>
+      <div class="i-lbl" id="i-l1" style="left:30px;top:300px">Vành đai 2,5<small>hoàn chỉnh tuyến</small></div>
+      <div class="i-lbl" id="i-l2" style="left:360px;top:110px">Cầu Bát Tràng</div>
+      <div class="i-lbl" id="i-l3" style="right:30px;top:300px;text-align:right">Lý Thánh Tông<small>điểm kết nối</small></div>
+      <div class="i-out" id="i-out"><span class="tri-dn" style="border-top-color:#FF5A1F"></span>Mục tiêu: <b>giảm tải cầu Thanh Trì</b></div>
+    </div>
+
+  </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#gbg-06-impact',{opacity:0},{opacity:1,duration:0.6,ease:'none'},0.05);
+
+    tl.fromTo('#i-kick',{autoAlpha:0,x:-20,y:0},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},0.05);
+    tl.fromTo('#i-net',{autoAlpha:0,y:24},{autoAlpha:1,y:0,duration:0.5,ease:'power3.out'},0.1);
+    tl.fromTo('#ir0',{autoAlpha:0,x:0,y:10},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},0.50);
+    tl.fromTo('#ib0',{scaleX:0},{scaleX:1,duration:0.6,ease:'power3.out'},0.60);
+    tl.fromTo('#ir1',{autoAlpha:0,x:0,y:10},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},1.28);
+    tl.fromTo('#ib1',{scaleX:0},{scaleX:1,duration:0.6,ease:'power3.out'},1.38);
+    tl.fromTo('#ir2',{autoAlpha:0,x:0,y:10},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},2.66);
+    tl.fromTo('#ib2',{scaleX:0},{scaleX:1,duration:0.6,ease:'power3.out'},2.76);
+    tl.fromTo('#i-route',{autoAlpha:0,y:24},{autoAlpha:1,y:0,duration:0.5,ease:'power3.out'},3.62);
+    tl.fromTo('#i-n1',{autoAlpha:0,scale:0.9},{autoAlpha:1,scale:1,duration:0.3,ease:'back.out(1.6)'},4.02);
+    tl.fromTo('#i-l1',{autoAlpha:0,x:0,y:8},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},4.12);
+    tl.fromTo('#i-path',{opacity:0},{opacity:1,duration:0.05},4.32);
+    tl.fromTo('#i-path',{strokeDashoffset:2400},{strokeDashoffset:0,duration:1.3,ease:'power2.inOut'},4.34);
+    tl.fromTo('#i-n2',{autoAlpha:0,scale:0.9},{autoAlpha:1,scale:1,duration:0.3,ease:'back.out(1.6)'},5.32);
+    tl.fromTo('#i-l2',{autoAlpha:0,x:0,y:8},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},5.42);
+    tl.fromTo('#i-n3',{autoAlpha:0,scale:0.9},{autoAlpha:1,scale:1,duration:0.3,ease:'back.out(1.6)'},5.57);
+    tl.fromTo('#i-l3',{autoAlpha:0,x:0,y:8},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},5.62);
+    tl.fromTo('#i-out',{autoAlpha:0,x:0,y:10},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},6.08);
+
+    window.__timelines['06-impact'] = tl;
+  </script>
+</template>

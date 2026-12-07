@@ -1,0 +1,90 @@
+<template>
+  <style>
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+
+#root { position:absolute; inset:0; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#fff; background:transparent; font-variant-numeric:tabular-nums; }
+#content { position:absolute; inset:0; transform-origin:50% 45%; }
+.kick { position:absolute; left:64px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.credit { position:absolute; right:14px; bottom:12px; padding:5px 10px; border-radius:6px; background:rgba(11,14,20,0.78); font-weight:500; font-size:22px; color:rgba(255,255,255,0.9); }
+.glow { box-shadow:0 0 40px rgba(255,90,31,0.14); }
+/* ---- terminal board pieces ---- */
+.term { position:absolute; background:#121724; border:1.5px solid rgba(255,255,255,0.12); border-radius:16px; opacity:0; }
+.term-h { display:flex; align-items:center; justify-content:space-between; padding:18px 28px; border-bottom:1.5px solid rgba(255,255,255,0.10); }
+.term-h .t { font-weight:700; font-size:24px; letter-spacing:0.18em; text-transform:uppercase; color:rgba(255,255,255,0.62); }
+.term-h .live { display:flex; align-items:center; gap:10px; font-weight:800; font-size:22px; letter-spacing:0.16em; color:#FF5A1F; }
+.term-h .live i { width:10px; height:10px; border-radius:50%; background:#FF5A1F; display:block; }
+.grid-bg { position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,0.045) 1.5px, transparent 1.5px), linear-gradient(90deg, rgba(255,255,255,0.045) 1.5px, transparent 1.5px); background-size:90px 90px; opacity:0; }
+.tri-up { display:inline-block; width:0; height:0; border-left:13px solid transparent; border-right:13px solid transparent; border-bottom:20px solid #FF5A1F; }
+.tri-dn { display:inline-block; width:0; height:0; border-left:13px solid transparent; border-right:13px solid transparent; border-top:20px solid #FF4438; }
+.ln-draw { fill:none; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:2400; stroke-dashoffset:2400; opacity:0; }
+
+
+.d-kick { top:330px; }
+.d-chart { position:absolute; left:0; top:400px; width:1080px; height:470px; }
+.d-chart .area { opacity:0; }
+.d-num { position:absolute; left:0; right:0; top:470px; text-align:center; font-weight:900; font-size:400px; line-height:1; letter-spacing:-0.04em; color:#FF5A1F; text-shadow:0 0 60px rgba(255,90,31,0.35); opacity:0; }
+.d-lab { position:absolute; left:64px; right:64px; top:900px; text-align:center; font-weight:800; font-size:46px; line-height:1.2; color:#fff; opacity:0; }
+.d-lab small { display:block; margin-top:8px; font-weight:600; font-size:30px; color:rgba(255,255,255,0.6); }
+.d-cmp { left:64px; right:64px; top:1090px; height:440px; padding:0; }
+.d-cmp .body { position:absolute; left:40px; right:40px; top:90px; bottom:36px; display:flex; align-items:flex-end; gap:40px; }
+.d-col { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; }
+.d-col .v { font-weight:900; font-size:56px; color:#fff; margin-bottom:10px; opacity:0; }
+.d-col .b { width:100%; border-radius:8px 8px 0 0; transform-origin:bottom; }
+.d-col .n { margin-top:12px; font-weight:700; font-size:24px; color:rgba(255,255,255,0.6); text-align:center; }
+.d-x3 { flex:none; align-self:center; font-weight:900; font-size:110px; color:#FF5A1F; opacity:0; }
+
+  </style>
+  <div id="root" data-composition-id="04-data" data-width="1080" data-height="1920">
+  <div class="grid-bg" id="gbg-04-data"></div>
+  <div id="content">
+
+    <div class="kick d-kick" id="d-kick"><span class="bar"></span>Con số chính</div>
+    <svg class="d-chart" viewBox="0 0 1080 640" preserveAspectRatio="none">
+      <path class="area" id="d-area" d="M40 600 L180 560 L320 575 L460 470 L600 495 L740 330 L880 360 L1040 120 L1040 640 L40 640 Z" fill="rgba(255,90,31,0.08)"/>
+      <path class="ln-draw" id="d-line" d="M40 600 L180 560 L320 575 L460 470 L600 495 L740 330 L880 360 L1040 120" stroke="rgba(255,90,31,0.4)" stroke-width="6" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <div class="d-num" id="d-num">0</div>
+    <div class="d-lab" id="d-lab">công trình đường bộ vượt sông Hồng<small>trong khu vực Hà Nội · theo quy hoạch</small></div>
+    <div class="term d-cmp glow" id="d-cmp"><div class="term-h"><div class="t">Đang khai thác → quy hoạch</div><div class="live"><i></i>×3</div></div>
+      <div class="body">
+        <div class="d-col"><div class="v" id="d-v1">9</div><div class="b" id="d-b1" style="height:70px;background:rgba(255,255,255,0.5)"></div><div class="n">Cầu đang khai thác</div></div>
+        <div class="d-x3" id="d-x3">×3</div>
+        <div class="d-col"><div class="v" id="d-v2" style="color:#FF5A1F">27</div><div class="b" id="d-b2" style="height:210px;background:#FF5A1F"></div><div class="n">Tổng công trình</div></div>
+      </div>
+    </div>
+
+  </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#gbg-04-data',{opacity:0},{opacity:1,duration:0.6,ease:'none'},0.05);
+
+    tl.fromTo('#d-kick',{autoAlpha:0,x:-20,y:0},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},0.10);
+    tl.fromTo('#d-line',{opacity:0},{opacity:1,duration:0.05},0.30);
+    tl.fromTo('#d-line',{strokeDashoffset:2400},{strokeDashoffset:0,duration:2.52,ease:'power2.inOut'},0.32);
+    tl.fromTo('#d-area',{opacity:0},{opacity:1,duration:0.5},2.52);
+    tl.fromTo('#d-num',{autoAlpha:0,scale:0.85},{autoAlpha:1,scale:1,duration:0.5,ease:'power3.out'},1.62);
+    (function(){ const o={v:0}; const el=document.querySelector('#d-num'); tl.fromTo(o,{v:0},{v:27,duration:1.15,ease:'power2.out',onUpdate:function(){el.textContent=Math.round(o.v);}},1.67); })();
+    tl.fromTo('#d-lab',{autoAlpha:0,x:0,y:14},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},2.32);
+    tl.fromTo('#d-cmp',{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:0.5,ease:'power3.out'},3.16);
+    tl.fromTo('#d-b1',{scaleY:0},{scaleY:1,duration:0.5,ease:'power3.out'},3.41);
+    tl.fromTo('#d-v1',{autoAlpha:0,x:0,y:8},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},3.66);
+    tl.fromTo('#d-x3',{autoAlpha:0,scale:0.9},{autoAlpha:1,scale:1,duration:0.4,ease:'back.out(1.6)'},3.76);
+    tl.fromTo('#d-b2',{scaleY:0},{scaleY:1,duration:0.6,ease:'power3.out'},3.91);
+    tl.fromTo('#d-v2',{autoAlpha:0,x:0,y:8},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},4.36);
+
+    window.__timelines['04-data'] = tl;
+  </script>
+</template>

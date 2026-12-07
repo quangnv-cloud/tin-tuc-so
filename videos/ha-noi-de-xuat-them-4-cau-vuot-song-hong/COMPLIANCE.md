@@ -1,0 +1,26 @@
+# COMPLIANCE — ha-noi-de-xuat-them-4-cau-vuot-song-hong
+policy_version: youtube v1.0 / meta v3.0
+checked_at: 2026-12-07T13:50:00Z
+platforms: [facebook_reel, youtube_shorts]
+
+GATE A (topic pick): GREEN — A2: quy hoạch / chính sách hạ tầng giao thông, đưa ở mức nội dung đề xuất đang lấy ý kiến người dân, không bình luận chính trị. Các từ khoá trending đã loại: xổ số hà nội / xspy / xsmb / sxmb / xsmt / lịch âm / đinh mùi / tử vi (cờ bạc – mê tín), U17 Nhật–Pháp / Troyes–Lyon / Mourinho / Tottenham–Arsenal / Atlético–Betis / Milan–Parma / Real Madrid / Bundesliga / Liga MX… (thể thao nước ngoài không yếu tố VN), hari won / kim tử long / eum moon suk / lisa / đan thy (đời tư người nổi tiếng), nguyễn ngọc thủy (Shark Thủy – án hình sự), karaoke / đánh bạc / bún bò phong béo / cảnh sát (hình sự – điều tra), hùng cao / tháp trump / huy hiệu đảng / thi nghị quyết đại hội XIV / triển lãm quốc phòng / tàu ngầm / xe tăng / bao (Houthi) / estonia (chính trị – quân sự – đối ngoại), đầu tư bất động sản / chứng khoán (khuyến nghị đầu tư). Ứng viên A2 đã cân nhắc: "biển đông" 1000+ (áp thấp đã suy yếu, kênh đã có video áp thấp Biển Đông), "luật đất đai 2026" 1000+ (chỉ có ở trend, không có item news), "luật căn cước" 200+ (nguồn CafeF/GenK/Kenh14), "nhiệt độ" 200+ (đã làm video ngày 6/12). Chọn "cầu vượt" vì có ở CẢ category=trend VÀ category=news (Dân Trí + Tuổi Trẻ cùng ngày 7/12), số liệu đầy đủ, hai nguồn khớp nhau.
+trending_signal: "cầu vượt / vị trí 12/261 trong category=trend / 100+ (related Dân Trí + Tuổi Trẻ 'Hà Nội đề xuất ưu tiên xây thêm 4 cầu vượt sông Hồng', Tiền Phong 'Hà Nội định hướng xây 27 cầu vượt sông Hồng')"
+GATE B (content):   GREEN
+GATE C (final):     PASS
+
+decision: APPROVE
+risk_level: GREEN
+ai_disclosure_required: false
+copyright_notes: "ảnh og:image Tuổi Trẻ (cầu Nhật Tân, flycam) qua ?image=f5b5cb4b8d95 dùng ở Hook + act 2, ghi 'Ảnh: Tuổi Trẻ', không chỉnh sửa nội dung ảnh; ảnh Dân Trí (9af97bf28349) có watermark 'DANTRI' nên không dùng. Bảng terminal / cột / sparkline / sơ đồ tuyến là đồ hoạ CSS-SVG tự dựng. Giọng đọc Vbee AI narrator chung (HN - Minh Quân, tài khoản GỐC). Nhạc nền Google Lyria tự sinh (lyria-recipe.py, recipe calm, negative-prompt vocals — Gemini xác nhận không có vocal). SFX bộ repo. Video 100% tự dựng."
+claims_verified:
+  - "Quy hoạch giao thông vận tải Thủ đô Hà Nội tầm nhìn 100 năm đang lấy ý kiến nhân dân — Dân Trí (?article=9af97bf28349) + Tuổi Trẻ (f5b5cb4b8d95, dẫn báo cáo tóm tắt của Sở Xây dựng Hà Nội)"
+  - "Đề xuất xem xét xây mới 4 cầu Bát Tràng, Mai Động, Cự Khối, Tàm Xá (Phú Thượng) — Dân Trí + Tuổi Trẻ (Tuổi Trẻ viết 'Tầm Xá'; dùng 'Tàm Xá' theo Dân Trí, đúng tên địa danh)"
+  - "27 công trình đường bộ vượt sông Hồng khu vực Hà Nội = 9 cầu đang khai thác + 7 cầu đang triển khai + 11 công trình quy hoạch — Dân Trí + Tuổi Trẻ (liệt kê tên đủ 9/7/11)"
+  - "'Gấp 3 lần số cầu đang khai thác' — phép tính 27 ÷ 9 từ số liệu nguồn (góc trình bày riêng)"
+  - "Long Biên, Chương Dương, Thăng Long quy mô nhỏ; Long Biên & Thăng Long đi chung đường sắt; Chương Dương thường xuyên ùn tắc; cầu mới đang thi công nên cầu cũ trung tâm vẫn quá tải — Dân Trí + Tuổi Trẻ"
+  - "Thanh Trì, Vĩnh Tuy 1, Vĩnh Tuy 2, Nhật Tân 6–8 làn; Vĩnh Thịnh, Văn Lang 4 làn — Dân Trí (biểu đồ cột vẽ đúng 6–8 / 4)"
+  - "Sông Đuống 9 công trình (4 đang dùng + 5 quy hoạch); sông Đà 4 công trình (2 đã xây + 2 quy hoạch mới) — Dân Trí + Tuổi Trẻ"
+  - "Hoàn chỉnh Vành đai 2,5 qua cầu Bát Tràng, nối đường Lý Thánh Tông, giảm tải cầu Thanh Trì — Dân Trí + Tuổi Trẻ"
+sensitive_flags: ["quy hoạch đô thị — nêu rõ là ĐỀ XUẤT đang lấy ý kiến người dân (chip 'Đang lấy ý kiến' + caption 'cần theo dõi quyết định chính thức'), không khẳng định đã được phê duyệt"]
+vietnam_legal_flags: []
+notes: "B6: tiêu đề = sự kiện + số liệu (đề xuất thêm 4 cầu, 27 công trình), không giật tít. B7: góc nhìn riêng = đọc quy hoạch như bảng điện tử — tách 27 công trình thành 3 trạng thái (9/7/11) bằng thanh tỷ lệ, quy về tỷ số ×3, đặt tải của cầu cũ cạnh quy mô làn xe cầu mới, mở rộng ra mạng 3 sông (Hồng 27 · Đuống 9 · Đà 4) bằng thanh tỷ lệ thật; style 10-stock-terminal khác video trước (9-editorial-clipping). Act 6 = nội dung đồ án đã công bố. Verify: 48,4s thiết kế / file 48,5s (1080×1920, 30fps, h264 render --quality high --video-bitrate 10M, AAC 192k); silencedetect -40dB/0,6s: không có khoảng lặng; loudness -14,4 LUFS / TP -1,3 dBTP (loudnorm 2-pass + limiter, gốc -20,1); frame cuối reveal mỗi act: Hook tag ~1450, What ô 4 cầu ~1505, Facts khung ~1600 (thanh 9·7·11 ~1440), Data khung ×3 ~1530, Context thanh quá tải ~1540, Impact khung Vành đai ~1600, CTA chữ ký ~1470 (+ caption karaoke ~1580–1630); act 4 đã sửa đường biểu đồ không cắt chữ, act 5 đã sửa 'Chương Dương' dính ghi chú (render lần 2); transcript Gemini (gemini-3-flash-preview; flash-latest 503) khớp SCRIPT.md từng câu, chỉ 'Tàm Xá' nghe thành 'Tám Xá' (nhầm thanh điệu gần giống); GARBLED: none; VOCALS_IN_MUSIC: no. Thumbnail t=3,5s (Hook vào xong ~2,6s): đủ logo + tên kênh + badge nguồn + tiêu đề + 2 tag. Voice: Vbee tài khoản GỐC. BGM: Google Lyria (không cần fallback ElevenLabs). Bản đăng FB/YT: output/ha-noi-de-xuat-them-4-cau-vuot-song-hong-fb.mp4 (nén ~1,3 Mbps, cùng nội dung, 7,9 MB — bản gốc 31,6 MB)."
