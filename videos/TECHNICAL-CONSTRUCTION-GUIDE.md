@@ -81,6 +81,7 @@ videos/<slug>/
 │   ├── sfx/                       # chime.mp3, click-soft.mp3, impact-bass-1.mp3, pop.mp3, whoosh-short.mp3
 │   └── img/article-hero.jpg       # ảnh báo thật, tải qua `?image=<id>` (xem PRODUCTION-WORKFLOW.md §1.9)
 ├── public/logo.png                # logo kênh — copy từ `_reference-astra-openai/public/logo.png`
+├── public/logo-bbh-mark.png       # icon Bot Bán Hàng (BẮT BUỘC) — copy từ `_reference-astra-openai/public/logo-bbh-mark.png`
 ├── output/
 │   ├── <slug>.mp4                 # render cuối — COMMIT, không bị .gitignore
 │   └── thumbnail.jpg              # frame trích ở giây 3–5 của Hook
@@ -201,6 +202,10 @@ dấu hiệu đã qua ít nhất 1 lần mở/lưu bằng Studio GUI, tool tự 
       #ba-brand .mark { width: 44px; height: 44px; flex: none; }
       #ba-brand .mark img { display: block; width: 100%; height: 100%; }
       #ba-brand .word { font-weight: 800; font-size: 24px; letter-spacing: 0.01em; color: #fff; }
+      /* Logo Bot Bán Hàng (BẮT BUỘC từ 2026-12-09) — icon robot đặt ngay cạnh logo kênh, ngăn bằng 1 vạch mảnh */
+      #ba-brand .sep { width: 1.5px; height: 30px; background: rgba(255,255,255,0.35); flex: none; }
+      #ba-brand .bbh { width: 41px; height: 44px; flex: none; }
+      #ba-brand .bbh img { display: block; width: 100%; height: 100%; }
     </style>
   </head>
   <body>
@@ -237,7 +242,7 @@ dấu hiệu đã qua ít nhất 1 lần mở/lưu bằng Studio GUI, tool tự 
 
       <div data-hf-id="hf-4xka" id="brand-anchor">
         <div data-hf-id="hf-mr34" id="ba-source"><span data-hf-id="hf-9gry" class="dot"></span><span data-hf-id="hf-u83e">Nguồn: VnExpress</span></div>
-        <div data-hf-id="hf-218y" id="ba-brand"><span data-hf-id="hf-zeo6" class="mark"><img data-hf-id="hf-rrs2" src="public/logo.png" alt=""></span><span data-hf-id="hf-ottk" class="word">Tin Tức Số</span></div>
+        <div data-hf-id="hf-218y" id="ba-brand"><span data-hf-id="hf-zeo6" class="mark"><img data-hf-id="hf-rrs2" src="public/logo.png" alt=""></span><span data-hf-id="hf-ottk" class="word">Tin Tức Số</span><span class="sep"></span><span class="bbh"><img src="public/logo-bbh-mark.png" alt="Bot Bán Hàng"></span></div>
       </div>
 
       <audio data-hf-id="hf-gaf1" id="el-voice-1" src="assets/voice/line1.mp3" data-start="0" data-duration="6.347755" data-track-index="10" data-audio-group="voiceover"></audio>
@@ -286,7 +291,9 @@ dấu hiệu đã qua ít nhất 1 lần mở/lưu bằng Studio GUI, tool tự 
    từng frame. Nó gồm đúng 2 phần tử con:
    - `#ba-source` (góc **trên-trái**): 1 chấm cam + text `Nguồn: <tên báo>` — style **fixed**,
      không đổi theo act.
-   - `#ba-brand` (góc **trên-phải**): logo (`public/logo.png`) + chữ `Tin Tức Số` — style **fixed**.
+   - `#ba-brand` (góc **trên-phải**): logo (`public/logo.png`) + chữ `Tin Tức Số` + vạch ngăn `.sep`
+     + icon **Bot Bán Hàng** (`public/logo-bbh-mark.png`, `.bbh` 41×44px) — style **fixed**. Logo
+     Bot Bán Hàng là **BẮT BUỘC** ở mọi video từ 2026-12-09 (giống kênh Kinh Tế Số) — thiếu = lỗi brand.
    - Toàn khối có `opacity: 0` mặc định trong CSS, và **CHỈ 1 dòng GSAP** ở cuối file bật nó lên:
      `tl.set('#brand-anchor', { opacity: 1 }, <data-duration của Hook>)` — tức Brand Anchor **ẩn
      trong suốt Hook**, xuất hiện đúng lúc Hook kết thúc, và **giữ nguyên `opacity:1` tới hết
@@ -447,6 +454,11 @@ biến thể B khi style dựng là `4-split-comparison` và muốn Hook "gợi 
     .hk-logo { width: 52px; height: 52px; flex: none; }
     .hk-logo img { display: block; width: 100%; height: 100%; }
     .hk-mw { font-weight: 800; font-size: 30px; letter-spacing: 0.01em; color: #fff; }
+    /* Logo Bot Bán Hàng trong masthead Hook (BẮT BUỘC từ 2026-12-09, giống masthead Kinh Tế Số) */
+    .hk-sep { width: 2px; height: 34px; background: rgba(255,255,255,0.35); margin: 0 6px; flex: none; }
+    .hk-bbh { width: 48px; height: 52px; flex: none; }
+    .hk-bbh img { display: block; width: 100%; height: 100%; }
+    .hk-bbw { font-weight: 700; font-size: 26px; letter-spacing: 0.01em; color: rgba(255,255,255,0.92); }
 
     .hk-badge { display: inline-flex; align-items: center; gap: 12px; padding: 8px 18px 8px 8px; border-radius: 100px; border: 1.5px solid rgba(255,90,31,0.85); background: rgba(255,90,31,0.1); margin-bottom: 56px; opacity: 0; }
     .hk-badge .ring { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #FF5A1F; display: flex; align-items: center; justify-content: center; flex: none; }
@@ -476,6 +488,9 @@ biến thể B khi style dựng là `4-split-comparison` và muốn Hook "gợi 
       <div class="hk-masthead">
         <div class="hk-logo"><img src="public/logo.png" alt=""></div>
         <div class="hk-mw">Tin Tức Số</div>
+        <div class="hk-sep"></div>
+        <div class="hk-bbh"><img src="public/logo-bbh-mark.png" alt="Bot Bán Hàng"></div>
+        <div class="hk-bbw">Bot Bán Hàng</div>
       </div>
       <div class="hk-badge"><span class="ring"><span class="dot"></span></span><span class="lbl">Nguồn: {{TÊN_BÁO}} · {{NGÀY}}</span></div>
       <div class="hk-name-wrap"><div class="hk-name" id="hk-name1">{{DÒNG_1_TÊN_CHỦ_THỂ}}</div></div>

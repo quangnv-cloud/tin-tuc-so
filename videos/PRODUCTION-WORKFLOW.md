@@ -80,7 +80,7 @@ riêng lỗi đọc lắp do viết tắt.
    Act 7 CTA theo mẫu `videos/_reference-astra-openai/compositions/frames/07-cta.html` (bố cục — đổi màu sang cam `#FF5A1F`).
 3. `data-duration` mỗi frame = độ dài voice thật + đệm ~0.3–0.5s. Rà lại mốc animation nội bộ.
 4. Tổng thời lượng **dưới 75s**.
-5. Ảnh Hook / Article Image Card dùng file đã tải ở §1.9. Logo dùng `public/logo.png`.
+5. Ảnh Hook / Article Image Card dùng file đã tải ở §1.9. Logo dùng `public/logo.png` + **logo Bot Bán Hàng `public/logo-bbh-mark.png` (bắt buộc từ 2026-12-09)** — đặt cạnh logo kênh ở Brand Anchor góc trên-phải và trong masthead Hook (xem `BRAND-SYSTEM.md` → Fixed Elements).
 
 ## 4. Nhạc nền & SFX
 
@@ -143,7 +143,7 @@ ffmpeg -y -ss 3.5 -i output/<slug>.mp4 -frames:v 1 -q:v 2 output/thumbnail.jpg
 ```
 `t` trong cửa sổ Hook (3–5s), SAU khi toàn bộ animation Hook vào ổn định (đọc timeline
 `compositions/frames/01-hook.html`: mốc `tl.fromTo` trễ nhất + `duration` của nó + ~0.3s). Xem lại
-bằng Read — xác nhận logo + tên kênh + badge nguồn + tiêu đề + 2 tag đều hiện đủ, rõ, không mờ.
+bằng Read — xác nhận logo + tên kênh + logo Bot Bán Hàng + badge nguồn + tiêu đề + 2 tag đều hiện đủ, rõ, không mờ.
 
 ## 8. Commit + push
 

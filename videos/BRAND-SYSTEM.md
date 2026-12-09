@@ -73,12 +73,19 @@ gõ trong HTML — kiểm tra và gỡ.
 
 - **Logo Tin Tức Số** (`public/logo.png` — quả địa cầu + vành quỹ đạo cam, đã tách nền) + chữ **"Tin Tức Số"** —
   góc **trên-phải**. Fixed vị trí / cỡ / margin. Không animation liên tục, không che nội dung.
+- **Logo Bot Bán Hàng — BẮT BUỘC ở MỌI video từ 2026-12-09** (yêu cầu người dùng, giống kênh Kinh Tế Số):
+  icon robot `public/logo-bbh-mark.png` (copy từ `videos/_reference-astra-openai/public/logo-bbh-mark.png`;
+  bản logo ngang đầy đủ "BOT BÁN HÀNG – AI Commerce Platform" là `logo-bbh.png` cùng thư mục) đặt
+  **ngay cạnh** logo + chữ "Tin Tức Số" ở góc trên-phải, ngăn bằng 1 vạch mảnh trắng mờ. Cỡ ~44px
+  cao, ngang hàng logo kênh. Giữ nguyên màu cam gốc của logo, không tô lại, không làm méo tỉ lệ
+  (350×380). Hook cũng phải có logo này trong masthead (xem dưới). Code mẫu:
+  `TECHNICAL-CONSTRUCTION-GUIDE.md` mục 2 (`#ba-brand .sep/.bbh`) và mục Hook (`.hk-sep/.hk-bbh/.hk-bbw`).
 - **Nguồn** ("Nguồn: <tên nguồn>" hoặc "Nguồn: <tên nguồn quốc tế> · dịch") — góc **trên-trái**.
   Fixed typography. Không tự tạo / đổi tên nguồn.
 
 Hai anchor này dựng ở tầng root/`index.html`, hiện ngay khi Hook kết thúc — KHÔNG lặp lại độc lập
-trong từng frame. Frame Hook (0 → ~6s) tự mang masthead (logo + tên kênh) + badge nguồn + ngày
-trong panel riêng của nó.
+trong từng frame. Frame Hook (0 → ~6s) tự mang masthead (logo + tên kênh **+ vạch ngăn + icon Bot
+Bán Hàng + chữ "Bot Bán Hàng"**) + badge nguồn + ngày trong panel riêng của nó.
 
 ## Cân bằng dọc — nội dung phải LẤP ĐẦY khung 1080×1920 (bắt buộc, lỗi đã tái phát)
 
@@ -109,7 +116,7 @@ Giới hạn tổng: **dưới 75 giây** (nhỉnh hơn tuyến kinh doanh vì c
 
 | Act | Nội dung |
 | --- | --- |
-| 1. Hook | Masthead (logo + "Tin Tức Số") + badge nguồn + ngày + tên chủ thể TO + **2 tag tương phản ngắn** (vd "● Mạnh nhất  ● Tranh cãi nhất"). Hiểu được ngay khi tắt tiếng. |
+| 1. Hook | Masthead (logo + "Tin Tức Số" + icon Bot Bán Hàng + "Bot Bán Hàng") + badge nguồn + ngày + tên chủ thể TO + **2 tag tương phản ngắn** (vd "● Mạnh nhất  ● Tranh cãi nhất"). Hiểu được ngay khi tắt tiếng. |
 | 2. What happened | Chuyển từ hook sang nội dung tin thật (ảnh bài báo trong card + 1–2 câu chốt chuyện gì xảy ra). |
 | 3. Key facts | Ai / cái gì / khi nào — kinetic typography, lower third, data card. |
 | 4. Data moment | Con số / benchmark / mốc quan trọng nhất thành focal point — NUMBER > GRAPHIC. |
@@ -338,7 +345,7 @@ chung 9:16 — không tối ưu riêng theo nền tảng.
 
 ## Final QC Checklist
 
-Brand (đúng `#FF5A1F` / `#0B0E14`, logo + tên kênh góc trên-phải, nguồn góc trên-trái) · **Cân
+Brand (đúng `#FF5A1F` / `#0B0E14`, logo + tên kênh + icon Bot Bán Hàng góc trên-phải, nguồn góc trên-trái) · **Cân
 bằng dọc (nội dung lấp đầy khung, KHÔNG trống đen nửa dưới — xem mục "Cân bằng dọc")** · Text
 (headline dễ đọc, số liệu nổi bật, keyword highlight đúng màu, không nhồi chữ) · Motion (sinh động
 không lấn text, không effect thừa, không phần tử lộ tĩnh) · Image (ảnh thật trong card, không che
