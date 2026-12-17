@@ -1,0 +1,7 @@
+World Cup hai nghìn không trăm ba mươi vẫn chỉ có bốn mươi tám đội: Phi-pha bác đề xuất mở rộng lên sáu mươi tư đội, và châu Á vẫn giữ tám suất trực tiếp.
+Khuya mười sáu tháng mười hai, tại cuộc họp ở Doha, Qatar, Hội đồng Phi-pha đã thông qua cơ cấu phân bổ suất dự vòng chung kết cho kỳ World Cup kỷ niệm một trăm năm.
+Sáu đội chủ nhà được vào thẳng: Tây Ban Nha, Bồ Đào Nha, Morocco, cùng Argentina, Uruguay và Paraguay. Bốn mươi sáu suất trực tiếp giữ nguyên như năm hai nghìn không trăm hai mươi sáu: châu Âu mười sáu, châu Phi chín, châu Á tám.
+Thay đổi lớn nhất nằm ở vòng tranh vé vớt liên lục địa: số đội tăng từ sáu lên tám, nhưng vẫn chỉ có hai vé. Tỉ lệ giành vé giảm từ ba mươi ba phẩy ba phần trăm xuống còn hai mươi lăm phần trăm.
+Nhìn lại chặng đường: năm một nghìn chín trăm ba mươi, Uruguay đăng cai kỳ World Cup đầu tiên. Năm hai nghìn không trăm hai mươi hai, giải có ba mươi hai đội. Tháng tư năm hai nghìn không trăm hai mươi lăm, Nam Mỹ đề xuất sáu mươi tư đội, nhưng vấp phải phản đối từ lãnh đạo bóng đá châu Âu và châu Á.
+Đại diện châu Á ở vòng vé vớt giờ phải thắng hai trận mới có vé, không còn được miễn bán kết như Iraq năm hai nghìn không trăm hai mươi sáu. Lễ bốc thăm vòng loại châu Á đã được hoãn để chờ quyết định này, khi Việt Nam đang xếp hạng chín mươi chín thế giới.
+Giữ bốn mươi tám đội: bảo vệ chất lượng giải đấu, hay khép lại cơ hội của những đội như Việt Nam? Hãy để lại bình luận quan điểm của bạn.
