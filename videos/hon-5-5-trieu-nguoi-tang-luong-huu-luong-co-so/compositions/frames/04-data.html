@@ -1,0 +1,94 @@
+<template>
+  <style>
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+
+#root { position:absolute; inset:0; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#fff; background:transparent; font-variant-numeric:tabular-nums; }
+#content { position:absolute; inset:0; transform-origin:50% 45%; }
+.kick { position:absolute; left:64px; top:300px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.credit { position:absolute; right:14px; bottom:12px; padding:5px 10px; border-radius:6px; background:rgba(11,14,20,0.78); font-weight:500; font-size:22px; color:rgba(255,255,255,0.9); }
+.cutflash { position:absolute; inset:0; z-index:6; pointer-events:none; opacity:0; background:linear-gradient(180deg, rgba(255,90,31,0.4), rgba(255,68,56,0.18)); }
+.card { position:absolute; background:#121724; border-radius:22px; border:1.5px solid rgba(255,255,255,0.09); box-shadow:0 0 40px rgba(255,90,31,0.14); opacity:0; }
+.imgcard { position:absolute; border-radius:22px; overflow:hidden; background:#05070c; box-shadow:0 0 40px rgba(255,90,31,0.14); opacity:0; }
+.imgcard img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.lab { font-weight:700; font-size:24px; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.6); }
+.o { color:#FF5A1F; } .r { color:#FF4438; }
+.ln { overflow:hidden; } .ln > span { display:block; }
+.ring { position:absolute; }
+.ring svg { position:absolute; inset:0; width:100%; height:100%; transform:rotate(-90deg); overflow:visible; }
+.ring .trk { fill:none; stroke:rgba(255,255,255,0.08); }
+.ring .arc { fill:none; stroke-linecap:round; stroke-dasharray:100 100; stroke-dashoffset:100; opacity:0; }
+.ring .ctr { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+
+
+.cb-card { position:absolute; background:#121724; border-radius:24px; border:1.5px solid rgba(255,255,255,0.09); box-shadow:0 0 40px rgba(255,90,31,0.14); opacity:0; }
+.cb-kick { position:absolute; left:64px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.cb-kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.num { position:absolute; left:30px; top:26px; width:54px; height:54px; border-radius:14px; background:rgba(255,90,31,0.14); border:1.5px solid rgba(255,90,31,0.6); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:24px; color:#FF5A1F; }
+.dim { color:rgba(255,255,255,0.45); }
+
+.big { position:absolute; left:0; right:0; top:350px; text-align:center; font-weight:900; font-size:230px; line-height:1; letter-spacing:-0.03em; color:#FF5A1F; opacity:0; }
+.big .pl { font-size:150px; vertical-align:top; position:relative; top:22px; }
+.bsub { position:absolute; left:64px; right:64px; top:610px; text-align:center; font-weight:600; font-size:30px; color:rgba(255,255,255,0.78); opacity:0; }
+.chart { position:absolute; left:120px; right:120px; top:700px; height:600px; }
+.base { position:absolute; left:0; right:0; bottom:60px; height:2px; background:rgba(255,255,255,0.25); opacity:0; }
+.col { position:absolute; bottom:62px; width:270px; border-radius:18px 18px 4px 4px; transform-origin:50% 100%; opacity:0; }
+.col.lo { left:40px; background:rgba(255,255,255,0.22); border:1.5px solid rgba(255,255,255,0.35); }
+.col.hi { right:40px; background:linear-gradient(180deg,#FF5A1F,rgba(255,90,31,0.55)); box-shadow:0 0 40px rgba(255,90,31,0.25); }
+.cval { position:absolute; width:270px; text-align:center; font-weight:900; font-size:56px; color:#fff; opacity:0; }
+.cval small { font-size:30px; font-weight:700; color:rgba(255,255,255,0.7); }
+.clab { position:absolute; bottom:0; width:270px; text-align:center; font-weight:700; font-size:28px; letter-spacing:0.12em; text-transform:uppercase; color:rgba(255,255,255,0.65); opacity:0; }
+.chip { position:absolute; left:0; right:0; top:1360px; display:flex; justify-content:center; opacity:0; }
+.chip div { display:flex; align-items:center; gap:14px; padding:18px 30px; border-radius:16px; border:2px solid rgba(255,90,31,0.75); background:rgba(255,90,31,0.1); font-weight:700; font-size:32px; color:#fff; }
+.chip .sq { width:14px; height:14px; border-radius:3px; background:#FF5A1F; }
+
+  </style>
+  <div id="root" data-composition-id="04-data" data-width="1080" data-height="1920">
+  <div id="content">
+
+<div class="cb-kick" id="d-k" style="top:290px"><span class="bar"></span>Lương tối thiểu · từ 1/1/2027</div>
+<div class="big" id="d-big"><span class="pl">+</span><span id="d-n">0</span><span class="pl" style="font-size:130px">%</span></div>
+<div class="bsub" id="d-sub">Người lao động theo hợp đồng · Nghị định 399/2026/NĐ-CP</div>
+<div class="chart">
+  <div class="base" id="d-base"></div>
+  <div class="col lo" id="d-clo" style="height:323px"></div>
+  <div class="col hi" id="d-chi" style="height:456px"></div>
+  <div class="cval" id="d-vlo" style="left:40px; bottom:403px">4,04 <small>triệu</small></div>
+  <div class="cval o" id="d-vhi" style="right:40px; bottom:536px">5,7 <small>triệu</small></div>
+  <div class="clab" id="d-llo" style="left:40px">Thấp nhất</div>
+  <div class="clab" id="d-lhi" style="right:40px; color:#FF5A1F">Cao nhất</div>
+</div>
+<div class="chip" id="d-chip"><div><span class="sq"></span>Tăng cao nhất 390.000đ/tháng</div></div>
+
+  </div>
+  <div class="cutflash" id="cutflash"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#d-k',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},0.10);
+    tl.fromTo('#d-big',{autoAlpha:0,scale:0.85},{autoAlpha:1,scale:1,duration:0.5,ease:'back.out(1.6)'},2.12);
+    (function(){var o={v:0};var el=document.querySelector('#d-n');tl.to(o,{v:7.8,duration:1.0,ease:'power2.out',onUpdate:function(){el.textContent=(Math.abs(o.v-Math.round(o.v))<0.05?String(Math.round(o.v)):o.v.toFixed(1).replace('.',','))+'';}},2.22);})();
+    tl.fromTo('#d-sub',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},3.42);
+    tl.fromTo('#d-base',{autoAlpha:0,x:0,y:0},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},4.02);
+    tl.fromTo('#d-llo',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},4.12);
+    tl.fromTo('#d-lhi',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},4.22);
+    tl.fromTo('#d-chi',{autoAlpha:0,scaleY:0,transformOrigin:'50% 100%'},{autoAlpha:1,scaleY:1,duration:0.8,ease:'power3.out'},6.08);
+    tl.fromTo('#d-vhi',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},6.68);
+    tl.fromTo('#d-clo',{autoAlpha:0,scaleY:0,transformOrigin:'50% 100%'},{autoAlpha:1,scaleY:1,duration:0.8,ease:'power3.out'},8.20);
+    tl.fromTo('#d-vlo',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},8.80);
+    tl.fromTo('#d-chip',{autoAlpha:0,scale:0.6},{autoAlpha:1,scale:1,duration:0.5,ease:'back.out(1.8)'},9.60);
+
+    window.__timelines['04-data'] = tl;
+  </script>
+</template>
