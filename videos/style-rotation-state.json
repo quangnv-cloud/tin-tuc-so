@@ -477,6 +477,7 @@
       "trending_keyword": "bộ nội vụ (vị trí 59/281, 2000+); thất nghiệp (vị trí 37/281, 10000+)"
     },
     {"index": 1, "style": "2-chip-and-leaderboard", "slug": "xuat-nhap-khau-2026-ky-luc-1255-ty-usd", "date": "2026-12-22", "trending_keyword": "xuất khẩu (vị trí 71/269, 1000+)"},
-    {"index": 2, "style": "3-ticker-tape", "slug": "thi-lop-10-nam-2027-ba-mon-2028-hai-mon", "date": "2026-12-23", "trending_keyword": "bộ giáo dục và đào tạo (vị trí 19/211, 2000+)"}
+    {"index": 2, "style": "3-ticker-tape", "slug": "thi-lop-10-nam-2027-ba-mon-2028-hai-mon", "date": "2026-12-23", "trending_keyword": "bộ giáo dục và đào tạo (vị trí 19/211, 2000+)"},
+    {"index": 3, "style": "4-split-comparison", "slug": "sieu-trang-dem-giang-sinh-24-12-2026", "date": "2026-12-24", "trending_keyword": "siêu trăng (vị trí 11/194, 100+)"}
   ]
 }
