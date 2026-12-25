@@ -1,0 +1,11 @@
+{
+  "name": "thue-vat-tro-lai-10-phan-tram-tu-1-1-2027",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.8.30 preview",
+    "check": "npx --yes hyperframes@0.8.30 check",
+    "render": "npx --yes hyperframes@0.8.30 render",
+    "publish": "npx --yes hyperframes@0.8.30 publish"
+  }
+}
