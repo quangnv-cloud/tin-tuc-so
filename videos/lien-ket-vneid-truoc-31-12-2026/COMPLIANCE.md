@@ -20,4 +20,4 @@ claims_verified:
   - "Trang web giả hệ thống VNeID do Công an Hải Phòng phát hiện và khuyến cáo — chỉ qua tóm tắt kết quả tìm kiếm (LSVN, An ninh Thủ đô, CafeF)"
 sensitive_flags: ["định danh & quyền riêng tư — nêu nội dung quy định, hai lựa chọn CTA cân bằng"]
 vietnam_legal_flags: ["dữ liệu cá nhân / an ninh mạng — chỉ tường thuật quy định đã ban hành, caption nhắc theo dõi thông báo chính thức"]
-notes: "Verify: 74,2s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,6 LUFS / TP -1,4 dBTP; act giữa kết thúc ~1480px; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md 298/298 từ. Voice: Vbee tài khoản GỐC."
+notes: "Verify: 74,2s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,6 LUFS / TP -1,4 dBTP; act giữa kết thúc ~1480px; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md 298/298 từ. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 5,5 MB). Đăng: Facebook Reel post 122137521591451654 (video 1170225979212096, thumbnail code 200; API báo đang xử lý lúc đăng); YouTube MMjv5hg5IGU (public, gọi 1 lần, không trùng); thumbnail tùy chỉnh 403 youtube.thumbnail — quyền kênh chưa mở."
