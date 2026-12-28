@@ -21,4 +21,4 @@ claims_verified:
   - "14,92 triệu = 7,46 x 2, trên hình ghi rõ kênh tự tính"
 sensitive_flags: []
 vietnam_legal_flags: []
-notes: "Không nói 6,13 triệu người đều nhận gộp vì gồm cả nhóm hưu trí xã hội. Verify: 71,0s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,5 LUFS / TP -1,1 dBTP; act giữa kết thúc ~1480px; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md, chỉ khác cách viết số và 'hàng/hằng', 'ngày mùng 1'. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 7,9 MB)."
+notes: "Không nói 6,13 triệu người đều nhận gộp vì gồm cả nhóm hưu trí xã hội. Verify: 71,0s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,5 LUFS / TP -1,1 dBTP; act giữa kết thúc ~1480px; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md, chỉ khác cách viết số và 'hàng/hằng', 'ngày mùng 1'. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 7,9 MB). Đăng: Facebook Reel post 122138071161451654 (video 1240074275375154, thumbnail code 200; API báo đang xử lý lúc đăng); YouTube 7vvqvLazPqk (public, gọi 1 lần); thumbnail tùy chỉnh 403 — quyền kênh chưa mở."
