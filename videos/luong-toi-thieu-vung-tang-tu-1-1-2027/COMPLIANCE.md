@@ -21,4 +21,4 @@ claims_verified:
   - "7,3% và 13.000 đồng/ngày — trên hình ghi rõ kênh tự tính"
 sensitive_flags: []
 vietnam_legal_flags: []
-notes: "Verify: 66,4s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,5 LUFS / TP -1,2 dBTP; act giữa kết thúc ~1480px; smash-cut đã soát chuỗi frame; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md, chỉ khác cách viết số. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 5,9 MB)."
+notes: "Verify: 66,4s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,5 LUFS / TP -1,2 dBTP; act giữa kết thúc ~1480px; smash-cut đã soát chuỗi frame; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md, chỉ khác cách viết số. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 5,9 MB). Đăng: Facebook Reel post 122138334783451654 (video 2323493918382740, thumbnail code 200; API báo đang xử lý lúc đăng); YouTube 9C5i6N8YXFs (public, gọi 1 lần); thumbnail tùy chỉnh 403 — quyền kênh chưa mở."
