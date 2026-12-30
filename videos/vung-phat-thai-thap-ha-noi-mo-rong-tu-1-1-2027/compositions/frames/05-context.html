@@ -1,0 +1,77 @@
+<template>
+  <style>
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('assets/fonts/Montserrat-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('assets/fonts/Montserrat-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('assets/fonts/Montserrat-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('assets/fonts/Montserrat-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:800;src:url('assets/fonts/Montserrat-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-weight:900;src:url('assets/fonts/Montserrat-900-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+
+#root { position:absolute; inset:0; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#fff; background:transparent; font-variant-numeric:tabular-nums; }
+#content { position:absolute; inset:0; transform-origin:50% 45%; }
+.kick { position:absolute; left:64px; top:300px; display:flex; align-items:center; gap:14px; font-weight:700; font-size:26px; letter-spacing:0.22em; text-transform:uppercase; color:#FF5A1F; opacity:0; }
+.kick .bar { width:36px; height:4px; border-radius:2px; background:#FF5A1F; }
+.credit { position:absolute; right:14px; bottom:12px; padding:5px 10px; border-radius:6px; background:rgba(11,14,20,0.78); font-weight:500; font-size:22px; color:rgba(255,255,255,0.9); }
+.cutflash { position:absolute; inset:0; z-index:6; pointer-events:none; opacity:0; background:linear-gradient(180deg, rgba(255,90,31,0.4), rgba(255,68,56,0.18)); }
+.card { position:absolute; background:#121724; border-radius:22px; border:1.5px solid rgba(255,255,255,0.09); box-shadow:0 0 40px rgba(255,90,31,0.14); opacity:0; }
+.imgcard { position:absolute; border-radius:22px; overflow:hidden; background:#05070c; box-shadow:0 0 40px rgba(255,90,31,0.14); opacity:0; }
+.imgcard img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.lab { font-weight:700; font-size:24px; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.6); }
+.o { color:#FF5A1F; } .r { color:#FF4438; }
+.ln { overflow:hidden; } .ln > span { display:block; }
+.ring { position:absolute; }
+.ring svg { position:absolute; inset:0; width:100%; height:100%; transform:rotate(-90deg); overflow:visible; }
+.ring .trk { fill:none; stroke:rgba(255,255,255,0.08); }
+.ring .arc { fill:none; stroke-linecap:round; stroke-dasharray:100 100; stroke-dashoffset:100; opacity:0; }
+.ring .ctr { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+
+
+.abs { position:absolute; opacity:0; }
+.pn { position:absolute; left:64px; width:952px; background:#121724; border-radius:16px; border:1.5px solid rgba(255,255,255,0.1); box-shadow:0 0 40px rgba(255,90,31,0.14); opacity:0; }
+.pn .hd { position:absolute; left:36px; right:36px; top:26px; display:flex; justify-content:space-between; font-weight:700; font-size:25px; letter-spacing:0.08em; text-transform:uppercase; color:rgba(255,255,255,0.72); }
+.t1 { position:absolute; left:64px; top:352px; right:40px; font-weight:900; font-size:58px; line-height:1.18; letter-spacing:-0.01em; opacity:0; }
+.mb { position:absolute; bottom:0; border-radius:6px 6px 0 0; opacity:0; }
+.pth { fill:none; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:100 100; stroke-dashoffset:100; opacity:0; }
+
+#g-p { top:520px; height:790px; }
+.gl { left:36px; right:20px; font-weight:800; font-size:37px; white-space:nowrap; } .gt { position:absolute; left:36px; width:880px; height:76px; border-radius:8px; background:rgba(255,255,255,0.07); } .gs { position:absolute; height:76px; line-height:76px; border-radius:8px; background:#FF5A1F; color:#1a0800; text-align:center; font-weight:900; font-size:36px; white-space:nowrap; opacity:0; }
+.gx { left:640px; width:276px; text-align:center; font-weight:900; font-size:32px; }
+.tk { position:absolute; top:716px; width:80px; text-align:center; font-weight:700; font-size:27px; color:rgba(255,255,255,0.8); } .tv { position:absolute; top:88px; height:616px; width:2px; background:rgba(255,255,255,0.1); }
+#g-f { top:1330px; height:150px; } #g-f div { position:absolute; left:36px; right:20px; top:26px; font-weight:700; font-size:34px; line-height:1.45; }
+
+  </style>
+  <div id="root" data-composition-id="05-context" data-width="1080" data-height="1920">
+  <div id="content">
+
+<div class="kick" id="g-k"><span class="bar"></span>Xe tải chạy giờ nào</div>
+<div class="t1" id="g-t">Xe tải 2 – 3,5 tấn:<br><span class="o">hàng gì, giờ nấy</span></div>
+<div class="pn" id="g-p"><div class="hd"><span>Khung giờ được xét chấp thuận</span></div><div class="tk" style="left:-4px">0h</div><div class="tv" style="left:36px"></div><div class="tk" style="left:216px">6h</div><div class="tv" style="left:256px"></div><div class="tk" style="left:436px">12h</div><div class="tv" style="left:476px"></div><div class="tk" style="left:656px">18h</div><div class="tv" style="left:696px"></div><div class="tk" style="left:876px">24h</div><div class="tv" style="left:916px"></div><div class="abs gl" id="g0" style="top:104px"><span>Lương thực, thuốc, đồ gia dụng, gas</span></div><div class="gt" style="top:160px"></div><div class="gs" id="s00" style="top:160px;left:366px;width:220px">9h – 15h</div><div class="abs gl" id="g1" style="top:312px"><span>Bưu phẩm, xe bệnh viện, xe xử lý sự cố</span></div><div class="gt" style="top:368px"></div><div class="abs gx" id="gx" style="top:448px"><span class="o">19h30 – 21h</span></div><div class="gs" id="s10" style="top:368px;left:366px;width:257px">9h – 16h</div><div class="gs" id="s11" style="top:368px;left:751px;width:55px"></div><div class="abs gl" id="g2" style="top:520px"><span>Hàng bình ổn giá, bưu chính công ích</span></div><div class="gt" style="top:576px"></div><div class="gs" id="s20" style="top:576px;left:36px;width:880px">Cả ngày</div></div>
+<div class="pn" id="g-f"><div>Phải có văn bản chấp thuận của CSGT<br><span class="o">Nộp hồ sơ: 90 Trần Nhật Duật, Hoàn Kiếm</span></div></div>
+
+  </div>
+  <div class="cutflash" id="cutflash"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#g-k',{autoAlpha:0,x:-16,y:0},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},0.05);
+    tl.fromTo('#g-t',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},0.20);
+    tl.fromTo('#g-p',{autoAlpha:0,x:0,y:60,scale:0.97},{autoAlpha:1,x:0,y:0,scale:1,duration:0.5,ease:'power3.out'},0.70);
+    tl.fromTo('#g0',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},3.84);
+    tl.fromTo('#s00',{autoAlpha:0,scaleX:0,transformOrigin:'0% 50%'},{autoAlpha:1,scaleX:1,duration:0.55,ease:'power3.out'},4.24);
+    tl.fromTo('#g1',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},7.26);
+    tl.fromTo('#s10',{autoAlpha:0,scaleX:0,transformOrigin:'0% 50%'},{autoAlpha:1,scaleX:1,duration:0.55,ease:'power3.out'},7.66);
+    tl.fromTo('#s11',{autoAlpha:0,scaleX:0,transformOrigin:'0% 50%'},{autoAlpha:1,scaleX:1,duration:0.55,ease:'power3.out'},8.16);
+    tl.fromTo('#g2',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},9.76);
+    tl.fromTo('#s20',{autoAlpha:0,scaleX:0,transformOrigin:'0% 50%'},{autoAlpha:1,scaleX:1,duration:0.55,ease:'power3.out'},10.16);
+    tl.fromTo('#gx',{autoAlpha:0,x:0,y:16},{autoAlpha:1,x:0,y:0,duration:0.4,ease:'power2.out'},8.26);
+    tl.fromTo('#g-f',{autoAlpha:0,x:0,y:60,scale:0.97},{autoAlpha:1,x:0,y:0,scale:1,duration:0.5,ease:'power3.out'},1.40);
+
+    window.__timelines['05-context'] = tl;
+  </script>
+</template>
