@@ -21,4 +21,4 @@ claims_verified:
   - "Gấp 8 lần — trên hình ghi rõ kênh tự tính 3,6 : 0,45"
 sensitive_flags: []
 vietnam_legal_flags: []
-notes: "Verify: 74,3s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,4 LUFS / TP -1,5 dBTP (bản render gốc -20,2, đã nâng mức + limiter); act giữa kết thúc 1480px; smash-cut đã soát chuỗi frame; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén)."
+notes: "Verify: 74,3s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,4 LUFS / TP -1,5 dBTP (bản render gốc -20,2, đã nâng mức + limiter); act giữa kết thúc 1480px; smash-cut đã soát chuỗi frame; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 5,6 MB). Đăng: Facebook Reel post 122138554917451654 (video 1550173323696234, thumbnail code 200; API báo đang xử lý lúc đăng); YouTube DcyJI6iuu9g (public, gọi 1 lần); thumbnail tùy chỉnh YouTube 403 — tài khoản chưa có quyền."
