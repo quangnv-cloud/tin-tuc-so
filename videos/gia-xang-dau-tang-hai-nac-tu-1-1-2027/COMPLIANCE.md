@@ -20,4 +20,4 @@ claims_verified:
   - "8.700đ / 86.000đ mỗi lần đổ — trên hình ghi rõ kênh tự tính"
 sensitive_flags: []
 vietnam_legal_flags: []
-notes: "Mốc bắt đầu ưu đãi VAT lệch giữa các báo nên chỉ nói 'nhiều tháng qua'. Verify: 73,97s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,7 LUFS / TP -1,3 dBTP (gốc -20,8, đã nâng mức + limiter); act giữa kết thúc 1480px; smash-cut đã soát chuỗi frame; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 5 MB)."
+notes: "Mốc bắt đầu ưu đãi VAT lệch giữa các báo nên chỉ nói 'nhiều tháng qua'. Verify: 73,97s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,7 LUFS / TP -1,3 dBTP (gốc -20,8, đã nâng mức + limiter); act giữa kết thúc 1480px; smash-cut đã soát chuỗi frame; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 5 MB). Đăng: Facebook Reel post 122138800395451654 (video 1500524384753072, thumbnail code 200; API báo đang xử lý lúc đăng); YouTube vwQJCsecQhg (public, gọi 1 lần); thumbnail tùy chỉnh YouTube 403 — tài khoản chưa có quyền."
