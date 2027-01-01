@@ -20,4 +20,4 @@ claims_verified:
   - "Nhật thực hình khuyên 6/2 không thấy từ Việt Nam — VTC News, bảng NASA"
 sensitive_flags: ["an toàn mắt khi xem nhật thực — có khuyến cáo dùng kính chuyên dụng"]
 vietnam_legal_flags: []
-notes: "Verify: 73,87s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,7 LUFS / TP -1,4 dBTP (gốc -20,4, đã nâng mức + limiter); act giữa kết thúc ~1475px; smash-cut đã soát chuỗi frame; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 6,3 MB)."
+notes: "Verify: 73,87s, 1080x1920, 30fps, h264/AAC; silencedetect chỉ có fade-out cuối; -14,7 LUFS / TP -1,4 dBTP (gốc -20,4, đã nâng mức + limiter); act giữa kết thúc ~1475px; smash-cut đã soát chuỗi frame; transcript bản mix (ElevenLabs Scribe) khớp SCRIPT.md. Voice: Vbee tài khoản GỐC. Bản đăng: -fb.mp4 (nén, 6,3 MB). Đăng: Facebook Reel post 122139001899451654 (video 1511088037014126, thumbnail code 200; API báo đang xử lý lúc đăng); YouTube M0zQ_LdqMSw (public, gọi 1 lần); thumbnail tùy chỉnh YouTube 403 — tài khoản chưa có quyền, thử lại sau ~90s vẫn 403."
